@@ -150,7 +150,7 @@ export default function Hero() {
               
               {/* Background Model Image */}
               <Image
-                src="/images/hero-model.png"
+                src="/images/hero-model.webp"
                 alt="Woman with healthy, voluminous natural afro curls"
                 fill
                 className="object-cover object-center scale-[1.02] hover:scale-105 transition-transform duration-700"
@@ -205,3 +205,4 @@ export default function Hero() {
     </section>
   );
 }
+

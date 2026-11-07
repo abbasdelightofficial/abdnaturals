@@ -27,9 +27,6 @@ export default function Navbar() {
               <span className="font-serif text-lg sm:text-xl font-bold tracking-wider text-[#163826] leading-tight">
                 ABD NATURALS
               </span>
-              <span className="text-[9px] sm:text-[10px] font-semibold tracking-[0.2em] text-[#556956] uppercase mt-0.5">
-                African Botanical Apothecary
-              </span>
             </div>
           </Link>
 
@@ -105,27 +102,6 @@ export default function Navbar() {
                 />
               </svg>
               <span>Shop Now</span>
-            </Link>
-
-            {/* Profile Avatar Button */}
-            <Link
-              href="/account"
-              aria-label="User Account"
-              className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-[#d6cfbe] hover:border-[#173a28] flex items-center justify-center text-[#2d4734] hover:text-[#173a28] transition-colors"
-            >
-              <svg
-                className="w-4 h-4 sm:w-5 sm:h-5"
-                fill="none"
-                viewBox="0 0 24 24"
-                strokeWidth={1.5}
-                stroke="currentColor"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"
-                />
-              </svg>
             </Link>
           </div>
 
@@ -220,7 +196,7 @@ export default function Navbar() {
             >
               Contact
             </Link>
-            <div className="pt-2 border-t border-[#e8e2d4] flex flex-col gap-2">
+            <div className="pt-2 border-t border-[#e8e2d4]">
               <a
                 href="https://wa.me/"
                 target="_blank"
@@ -235,13 +211,6 @@ export default function Navbar() {
                 </svg>
                 WhatsApp Chat
               </a>
-              <Link
-                href="/account"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center gap-2 text-sm text-[#2d4734] px-2 py-1.5"
-              >
-                User Account
-              </Link>
             </div>
           </div>
         )}
@@ -250,3 +219,4 @@ export default function Navbar() {
     </header>
   );
 }
+
