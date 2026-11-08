@@ -19,10 +19,10 @@ export default function Hero() {
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center">
           
           {/* Left Column: Editorial & Value Props */}
-          <div className="lg:col-span-7 flex flex-col items-start space-y-7">
+          <div className="lg:col-span-6 flex flex-col items-start space-y-7 z-10">
             
             {/* Pill Tag */}
             <div className="inline-flex items-center gap-2 bg-[#d7e9db] text-[#19402a] px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs font-semibold tracking-wider uppercase border border-[#c4ddc9]">
@@ -144,15 +144,15 @@ export default function Hero() {
 
           </div>
 
-          {/* Right Column: Natural Afro Model - Seamlessly integrated without container or border */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-end items-center">
-            <div className="relative w-full max-w-[500px]">
+          {/* Right Column: Natural Afro Model - Large, borderless & prominently featured */}
+          <div className="lg:col-span-6 flex justify-center lg:justify-end items-center">
+            <div className="relative w-full max-w-[560px] sm:max-w-[620px] lg:max-w-[680px] xl:max-w-[720px]">
               <Image
-                src="/images/hero-model-transparent.png"
+                src="/images/hero-model-afro.png"
                 alt="Woman with healthy, voluminous natural afro curls"
                 width={625}
                 height={350}
-                className="w-full h-auto object-contain mix-blend-multiply select-none"
+                className="w-full h-auto object-contain select-none scale-100 sm:scale-105 lg:scale-110 xl:scale-115 origin-center lg:origin-right drop-shadow-sm"
                 priority
               />
             </div>
