@@ -144,15 +144,15 @@ export default function Hero() {
 
           </div>
 
-          {/* Right Column: Natural Afro Model - Large, borderless & prominently featured */}
-          <div className="lg:col-span-6 flex justify-center lg:justify-end items-center">
-            <div className="relative w-full max-w-[560px] sm:max-w-[620px] lg:max-w-[680px] xl:max-w-[720px]">
+          {/* Right Column: Natural Afro Model - Prominently enlarged and elevated to eliminate dead space */}
+          <div className="lg:col-span-6 flex justify-center lg:justify-end items-center lg:-mt-8 xl:-mt-12">
+            <div className="relative w-full max-w-[650px] sm:max-w-[720px] lg:max-w-[820px] xl:max-w-[900px]">
               <Image
                 src="/images/hero-model-afro.png"
                 alt="Woman with healthy, voluminous natural afro curls"
                 width={625}
                 height={350}
-                className="w-full h-auto object-contain select-none scale-100 sm:scale-105 lg:scale-110 xl:scale-115 origin-center lg:origin-right drop-shadow-sm"
+                className="w-full h-auto object-contain select-none scale-105 sm:scale-115 lg:scale-125 xl:scale-130 origin-center lg:origin-top-right drop-shadow-sm"
                 priority
               />
             </div>
