@@ -144,59 +144,17 @@ export default function Hero() {
 
           </div>
 
-          {/* Right Column: Hero Visual Card */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="relative w-full max-w-[440px] sm:max-w-[480px] aspect-[4/5] rounded-[2rem] sm:rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-[#fffdf7]">
-              
-              {/* Background Model Image */}
+          {/* Right Column: Natural Afro Model - Seamlessly integrated without container or border */}
+          <div className="lg:col-span-5 flex justify-center lg:justify-end items-center">
+            <div className="relative w-full max-w-[500px]">
               <Image
-                src="/images/hero-model.webp"
+                src="/images/hero-model-transparent.png"
                 alt="Woman with healthy, voluminous natural afro curls"
-                fill
-                className="object-cover object-center scale-[1.02] hover:scale-105 transition-transform duration-700"
+                width={625}
+                height={350}
+                className="w-full h-auto object-contain mix-blend-multiply select-none"
                 priority
               />
-
-              {/* Subtle bottom shadow vignette */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
-
-              {/* Floating Bottom Card Banner */}
-              <div className="absolute bottom-4 left-4 right-4 sm:bottom-5 sm:left-5 sm:right-5 bg-[#eae7de]/92 backdrop-blur-md rounded-2xl p-3.5 sm:p-4 border border-[#ded8cb]/80 shadow-lg flex items-center justify-between">
-                
-                {/* Left branding mark */}
-                <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#183a28] flex items-center justify-center flex-shrink-0 shadow-sm">
-                    <svg
-                      className="w-5 h-5 text-[#dbe8dc]"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      strokeWidth={2}
-                      stroke="currentColor"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3"
-                      />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 className="font-serif text-sm sm:text-base font-bold text-[#163826] leading-tight">
-                      Rooted in Nature
-                    </h3>
-                    <p className="text-[10px] tracking-[0.2em] uppercase font-semibold text-[#546556] mt-0.5">
-                      Made with Purpose
-                    </p>
-                  </div>
-                </div>
-
-                {/* Right Badge */}
-                <div className="text-[10px] sm:text-[11px] font-bold tracking-[0.16em] uppercase text-[#3e5242] border-l border-[#cecbbf] pl-4">
-                  Pure Formulation
-                </div>
-
-              </div>
-
             </div>
           </div>
 
