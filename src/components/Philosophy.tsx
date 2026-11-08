@@ -87,7 +87,7 @@ export default function Philosophy() {
                     Heritage Wisdom
                   </h3>
                   <p className="text-xs text-[#526154] leading-relaxed">
-                    Centuries-old African botanical traditions refined with precise balance.
+                    Time-tested African botanical traditions, carefully crafted to strengthen and nourish your natural curls.
                   </p>
                 </div>
               </div>
@@ -101,10 +101,10 @@ export default function Philosophy() {
                     </svg>
                   </div>
                   <h3 className="font-serif text-base font-bold text-[#143725] mb-1.5 leading-snug">
-                    Scientific Moisture Lock
+                    Deep Moisture Lock
                   </h3>
                   <p className="text-xs text-[#526154] leading-relaxed">
-                    Humectant and lipid balancing designed specifically for high and low porosity coils.
+                    Restores and seals in lasting hydration, keeping your coils soft, bouncy, and protected from breakage.
                   </p>
                 </div>
               </div>
@@ -121,7 +121,7 @@ export default function Philosophy() {
                     Routine Empowerment
                   </h3>
                   <p className="text-xs text-[#526154] leading-relaxed">
-                    Transforming high-stress wash days into soothing, restorative wellness rituals.
+                    Turns overwhelming wash days into simple, calming rituals that help your hair thrive with ease.
                   </p>
                 </div>
               </div>
