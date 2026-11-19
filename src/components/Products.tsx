@@ -23,7 +23,7 @@ const products: Product[] = [
     description:
       "Deep moisture sealant with raw shea & chebe extract. Locks hydration into dense hair strands for days.",
     pricing: "[Price on Request]",
-    image: "/images/products/product-1.png",
+    image: "/images/products/hair-butter.png",
   },
   {
     id: "clarifying-shampoo",
@@ -33,7 +33,7 @@ const products: Product[] = [
     description:
       "Sulfate-free scalp cleanser with tea tree & rosemary. Lifts buildup without stripping essential moisture.",
     pricing: "[Price on Request]",
-    image: "/images/products/product-2.png",
+    image: "/images/products/shampoo.png",
   },
   {
     id: "leave-in-conditioner",
@@ -43,7 +43,7 @@ const products: Product[] = [
     description:
       "Daily detangling & moisture milk with aloe vera. Softens curls immediately for effortless styling and comb-through.",
     pricing: "[Price on Request]",
-    image: "/images/products/product-3.png",
+    image: "/images/products/leave-in.png",
   },
   {
     id: "moisture-conditioner",
@@ -53,7 +53,7 @@ const products: Product[] = [
     description:
       "Slip & cuticle-smoothing botanical treatment. Restores elasticity and leaves hair velvety soft after every wash.",
     pricing: "[Price on Request]",
-    image: "/images/products/product-4.png",
+    image: "/images/products/rinse-out.png",
   },
   {
     id: "herbal-serum",
@@ -63,7 +63,7 @@ const products: Product[] = [
     description:
       "Concentrated follicle stimulation & shine elixir. Formulated with rosemary, black castor, and baobab.",
     pricing: "[Price on Request]",
-    image: "/images/products/product-5.png",
+    image: "/images/products/hair-serum.png",
   },
 ];
 

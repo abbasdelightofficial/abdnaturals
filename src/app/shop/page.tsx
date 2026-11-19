@@ -31,7 +31,7 @@ const allProducts: Product[] = [
     bestFor: "Thick coils, dry ends, twist-outs, and braid-outs",
     keyIngredients: "Raw Shea Butter, Pure Chebe Extract, Baobab Oil",
     pricing: "[Price on Request]",
-    image: "/images/products/product-1.png",
+    image: "/images/products/hair-butter.png",
   },
   {
     id: "clarifying-shampoo",
@@ -44,7 +44,7 @@ const allProducts: Product[] = [
     bestFor: "Itchy scalps, product buildup, refreshing dull curls",
     keyIngredients: "Tea Tree, Rosemary Water, Aloe Leaf Juice",
     pricing: "[Price on Request]",
-    image: "/images/products/product-2.png",
+    image: "/images/products/shampoo.png",
   },
   {
     id: "leave-in-conditioner",
@@ -57,7 +57,7 @@ const allProducts: Product[] = [
     bestFor: "Daily moisture boost, gentle finger-detangling, refreshing wash-and-gos",
     keyIngredients: "Aloe Vera, Slippery Elm Bark, Sweet Almond Oil",
     pricing: "[Price on Request]",
-    image: "/images/products/product-3.png",
+    image: "/images/products/leave-in.png",
   },
   {
     id: "moisture-conditioner",
@@ -70,7 +70,7 @@ const allProducts: Product[] = [
     bestFor: "Post-shampoo deep replenishment, improving curl elasticity",
     keyIngredients: "Hibiscus Flower Extract, Argan Oil, Marshmallow Root",
     pricing: "[Price on Request]",
-    image: "/images/products/product-4.png",
+    image: "/images/products/rinse-out.png",
   },
   {
     id: "herbal-serum",
@@ -83,20 +83,7 @@ const allProducts: Product[] = [
     bestFor: "Thinning edges, flaky scalps, soothing protective styles",
     keyIngredients: "Rosemary Oil, Jamaican Black Castor, Moringa Oil",
     pricing: "[Price on Request]",
-    image: "/images/products/product-5.png",
-  },
-  {
-    id: "complete-bundle",
-    size: "FULL 5-PIECE SET",
-    category: "THE COMPLETE REGIMEN",
-    categoryFilter: "bundles",
-    title: "The Moisture Mastery Routine Bundle",
-    description:
-      "All 5 foundational formulas working together as a complete routine: Cleanse, Condition, Detangle, Seal, and Stimulate. Everything your curls need from wash day to the next.",
-    bestFor: "A complete, worry-free routine reset for thriving natural hair",
-    keyIngredients: "Full Botanical Apothecary Suite",
-    pricing: "[Bundle Special Pricing]",
-    image: "/images/philosophy-apothecary.png",
+    image: "/images/products/hair-serum.png",
   },
 ];
 
@@ -147,12 +134,11 @@ export default function ShopPage() {
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
             {[
-              { id: "all", label: "All Products" },
+              { id: "all", label: "All Products (5)" },
               { id: "sealants", label: "Butters & Sealants" },
               { id: "conditioners", label: "Leave-Ins & Conditioners" },
               { id: "cleansers", label: "Clarifying Shampoo" },
               { id: "serums", label: "Scalp Serums" },
-              { id: "bundles", label: "Routine Bundles" },
             ].map((tab) => (
               <button
                 key={tab.id}
@@ -263,4 +249,3 @@ export default function ShopPage() {
     </div>
   );
 }
-
