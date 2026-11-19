@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import Philosophy from "@/components/Philosophy";
 import Products from "@/components/Products";
 import WhyUs from "@/components/WhyUs";
+import Journal from "@/components/Journal";
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
         <Philosophy />
         <Products />
         <WhyUs />
+        <Journal />
       </main>
     </div>
   );
