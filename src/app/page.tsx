@@ -5,6 +5,7 @@ import Products from "@/components/Products";
 import WhyUs from "@/components/WhyUs";
 import Journal from "@/components/Journal";
 import Testimonials from "@/components/Testimonials";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
         <Journal />
         <Testimonials />
       </main>
+      <Footer />
     </div>
   );
 }
