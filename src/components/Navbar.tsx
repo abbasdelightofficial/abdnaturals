@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { SITE_CONFIG } from "@/lib/constants";
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -69,7 +70,7 @@ export default function Navbar() {
             
             {/* WhatsApp Chat Button */}
             <a
-              href="https://wa.me/"
+              href={SITE_CONFIG.whatsappBaseUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-[#2d4734] hover:text-[#163826] px-2.5 py-2 transition-colors"
@@ -198,7 +199,7 @@ export default function Navbar() {
             </Link>
             <div className="pt-2 border-t border-[#e8e2d4]">
               <a
-                href="https://wa.me/"
+                href={SITE_CONFIG.whatsappBaseUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-sm text-[#2d4734] px-2 py-1.5"

@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { getWhatsAppLink } from "@/lib/constants";
 
 interface Product {
   id: string;
@@ -129,9 +130,9 @@ export default function Products() {
         {/* 5 Product Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-5">
           {products.map((product) => {
-            const whatsappLink = `https://wa.me/?text=${encodeURIComponent(
+            const whatsappLink = getWhatsAppLink(
               `Hello ABD Naturals, I would like to inquire about and order: ${product.title}`
-            )}`;
+            );
 
             return (
               <div

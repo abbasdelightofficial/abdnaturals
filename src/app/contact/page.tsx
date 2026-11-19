@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { SITE_CONFIG, getWhatsAppLink } from "@/lib/constants";
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
@@ -23,7 +24,7 @@ Hair Type: ${formData.hairType}
 Main Concern: ${formData.concern}
 My Question/Note: ${formData.message}`;
 
-    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank");
+    window.open(getWhatsAppLink(text), "_blank");
     setSubmitted(true);
   };
 
@@ -72,7 +73,7 @@ My Question/Note: ${formData.message}`;
                 </p>
               </div>
               <a
-                href="https://wa.me/"
+                href={SITE_CONFIG.whatsappBaseUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-xs font-semibold text-[#163826] hover:text-[#0c2417] inline-flex items-center gap-1.5"
@@ -95,10 +96,10 @@ My Question/Note: ${formData.message}`;
                 </p>
               </div>
               <a
-                href="mailto:contact@abdnaturals.com"
+                href={`mailto:${SITE_CONFIG.email}`}
                 className="text-xs font-semibold text-[#163826] hover:text-[#0c2417] inline-flex items-center gap-1.5"
               >
-                <span>contact@abdnaturals.com →</span>
+                <span>{SITE_CONFIG.email} →</span>
               </a>
             </div>
 
@@ -116,10 +117,10 @@ My Question/Note: ${formData.message}`;
                 </p>
               </div>
               <a
-                href="mailto:partners@abdnaturals.com"
+                href={`mailto:${SITE_CONFIG.email}?subject=${encodeURIComponent("Retail & Salon Partnership Inquiry")}`}
                 className="text-xs font-semibold text-[#163826] hover:text-[#0c2417] inline-flex items-center gap-1.5"
               >
-                <span>partners@abdnaturals.com →</span>
+                <span>{SITE_CONFIG.email} →</span>
               </a>
             </div>
 

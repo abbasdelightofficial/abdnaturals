@@ -63,7 +63,7 @@ export default function PrivacyPage() {
                 4. Contacting Our Data Officer
               </h2>
               <p>
-                If you have questions about your stored data, or wish to update or delete your details from our records, email us anytime at <a href="mailto:privacy@abdnaturals.com" className="text-[#143725] font-semibold underline">privacy@abdnaturals.com</a>.
+                If you have questions about your stored data, or wish to update or delete your details from our records, email us anytime at <a href="mailto:abdnaturalss@gmail.com" className="text-[#143725] font-semibold underline">abdnaturalss@gmail.com</a>.
               </p>
             </section>
 

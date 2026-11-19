@@ -3,11 +3,12 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { SITE_CONFIG, getWhatsAppLink } from "@/lib/constants";
 
 export default function Footer() {
-  const whatsappConsultUrl = `https://wa.me/?text=${encodeURIComponent(
+  const whatsappConsultUrl = getWhatsAppLink(
     "Hello ABD Naturals, I would like to get a personalized routine consultation for my hair type and moisture balance."
-  )}`;
+  );
 
   return (
     <footer className="w-full">
@@ -99,7 +100,7 @@ export default function Footer() {
               <div className="flex items-center gap-3">
                 {/* Instagram */}
                 <a
-                  href="https://instagram.com/abdnaturals"
+                  href={SITE_CONFIG.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
@@ -112,7 +113,7 @@ export default function Footer() {
 
                 {/* WhatsApp */}
                 <a
-                  href="https://wa.me/"
+                  href={SITE_CONFIG.whatsappBaseUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="WhatsApp"
@@ -125,7 +126,7 @@ export default function Footer() {
 
                 {/* Email */}
                 <a
-                  href="mailto:contact@abdnaturals.com"
+                  href={`mailto:${SITE_CONFIG.email}`}
                   aria-label="Email Us"
                   className="w-8 h-8 rounded-full bg-[#133221] hover:bg-[#1a422c] border border-[#204932] flex items-center justify-center text-[#fed485] transition-colors"
                 >
@@ -206,17 +207,17 @@ export default function Footer() {
               </h4>
               <ul className="space-y-2.5 text-xs">
                 <li>
-                  <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                  <a href={SITE_CONFIG.whatsappBaseUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
                     WhatsApp Direct
                   </a>
                 </li>
                 <li>
-                  <a href="https://instagram.com/abdnaturals" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
-                    Instagram @abdnaturals
+                  <a href={SITE_CONFIG.instagramUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                    Instagram {SITE_CONFIG.instagramHandle}
                   </a>
                 </li>
                 <li>
-                  <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                  <a href={SITE_CONFIG.whatsappBaseUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
                     1-on-1 Consultation
                   </a>
                 </li>

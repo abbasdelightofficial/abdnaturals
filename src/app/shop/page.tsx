@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { getWhatsAppLink } from "@/lib/constants";
 
 interface Product {
   id: string;
@@ -172,9 +173,9 @@ export default function ShopPage() {
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {filtered.map((product) => {
-              const whatsappOrderUrl = `https://wa.me/?text=${encodeURIComponent(
+              const whatsappOrderUrl = getWhatsAppLink(
                 `Hello ABD Naturals, I would like to order: ${product.title} (${product.size}). Can you provide price and delivery details?`
-              )}`;
+              );
 
               return (
                 <div

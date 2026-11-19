@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { getWhatsAppLink } from "@/lib/constants";
 
 interface JournalPost {
   id: string;
@@ -172,9 +173,9 @@ export default function JournalPage() {
 
                 <div className="pt-3 border-t border-[#f0ebd9]">
                   <a
-                    href={`https://wa.me/?text=${encodeURIComponent(
+                    href={getWhatsAppLink(
                       `Hello ABD Naturals, I was reading your Hair Journal article "${post.title}" and would love to ask a question about my hair.`
-                    )}`}
+                    )}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs sm:text-[13px] font-semibold text-[#163826] group-hover:text-[#0c2417] transition-colors"
