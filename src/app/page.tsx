@@ -4,6 +4,7 @@ import Philosophy from "@/components/Philosophy";
 import Products from "@/components/Products";
 import WhyUs from "@/components/WhyUs";
 import Journal from "@/components/Journal";
+import Testimonials from "@/components/Testimonials";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
         <Products />
         <WhyUs />
         <Journal />
+        <Testimonials />
       </main>
     </div>
   );
