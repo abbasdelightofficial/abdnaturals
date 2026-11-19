@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Philosophy from "@/components/Philosophy";
 import Products from "@/components/Products";
+import WhyUs from "@/components/WhyUs";
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
         <Hero />
         <Philosophy />
         <Products />
+        <WhyUs />
       </main>
     </div>
   );
