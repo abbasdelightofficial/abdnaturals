@@ -140,19 +140,18 @@ export default function Products() {
                 className="bg-white rounded-2xl p-3.5 sm:p-4 border border-[#e6dfd1] shadow-2xs hover:shadow-md hover:border-[#d4caba] transition-all flex flex-col justify-between group"
               >
                 <div>
-                  {/* Top Image Container with Size Pill */}
-                  <div className="relative w-full aspect-[4/3] rounded-xl bg-[#faf6ee] p-2 flex items-center justify-center overflow-hidden mb-3 border border-[#f0ebd9]">
-                    <span className="absolute top-2 left-2 z-10 bg-white/95 backdrop-blur-xs text-[9px] sm:text-[10px] font-bold text-[#556956] tracking-wider uppercase px-2 py-0.5 rounded shadow-2xs border border-[#eae3d5]">
+                  {/* Top Image Container with Size Pill - Filling the card attractively */}
+                  <div className="relative w-full aspect-[4/3] sm:aspect-[1/1] lg:aspect-[4/5] rounded-xl overflow-hidden mb-3.5 bg-[#f6eee2] border border-[#ebe1cf] shadow-2xs">
+                    <span className="absolute top-2.5 left-2.5 z-10 bg-white/95 backdrop-blur-xs text-[9px] sm:text-[10px] font-bold text-[#4a5c4b] tracking-wider uppercase px-2.5 py-1 rounded shadow-2xs border border-[#eae3d5]">
                       {product.size}
                     </span>
-                    <div className="relative w-full h-full">
-                      <Image
-                        src={product.image}
-                        alt={product.title}
-                        fill
-                        className="object-contain object-center group-hover:scale-105 transition-transform duration-500"
-                      />
-                    </div>
+                    <Image
+                      src={product.image}
+                      alt={product.title}
+                      fill
+                      className="object-cover object-center group-hover:scale-108 transition-transform duration-700 ease-out"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 33vw, 20vw"
+                    />
                   </div>
 
                   {/* Category Pill Tag */}

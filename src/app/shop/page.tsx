@@ -169,19 +169,18 @@ export default function ShopPage() {
                   className="bg-white rounded-2xl p-5 sm:p-6 border border-[#e6dfd1] shadow-2xs hover:shadow-md hover:border-[#d4caba] transition-all flex flex-col justify-between group"
                 >
                   <div>
-                    {/* Image Box */}
-                    <div className="relative w-full aspect-[4/3] rounded-xl bg-[#faf6ee] p-4 flex items-center justify-center overflow-hidden mb-4 border border-[#f0ebd9]">
-                      <span className="absolute top-3 left-3 z-10 bg-white/95 backdrop-blur-xs text-[10px] font-bold text-[#556956] tracking-wider uppercase px-2.5 py-1 rounded shadow-2xs border border-[#eae3d5]">
+                    {/* Image Box - Filling the card attractively with high-resolution presentation */}
+                    <div className="relative w-full aspect-[4/3] sm:aspect-[1/1] rounded-2xl overflow-hidden mb-5 bg-[#f6eee2] border border-[#ebe1cf] shadow-2xs">
+                      <span className="absolute top-3 left-3 z-10 bg-white/95 backdrop-blur-xs text-[10px] font-bold text-[#4a5c4b] tracking-wider uppercase px-2.5 py-1 rounded shadow-xs border border-[#eae3d5]">
                         {product.size}
                       </span>
-                      <div className="relative w-full h-full">
-                        <Image
-                          src={product.image}
-                          alt={product.title}
-                          fill
-                          className="object-contain object-center group-hover:scale-105 transition-transform duration-500"
-                        />
-                      </div>
+                      <Image
+                        src={product.image}
+                        alt={product.title}
+                        fill
+                        className="object-cover object-center group-hover:scale-108 transition-transform duration-700 ease-out"
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      />
                     </div>
 
                     {/* Category */}

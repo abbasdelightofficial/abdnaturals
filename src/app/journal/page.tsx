@@ -56,7 +56,7 @@ const journalPosts: JournalPost[] = [
     title: "Low Porosity vs. High Porosity: The Simple At-Home Test",
     summary:
       "Stop guessing what your hair wants. Understand how your hair cuticle behaves with water so you can choose the right leave-ins and sealants every single time.",
-    image: "/images/products/product-4.png",
+    image: "/images/products/rinse-out.png",
   },
   {
     id: "protective-styling",
@@ -66,7 +66,7 @@ const journalPosts: JournalPost[] = [
     title: "How to Keep Protective Styles Truly Protective",
     summary:
       "Braids, twists, and cornrows are amazing for length retention—unless they dry your scalp out. Here is how to keep your scalp hydrated and itch-free all month long.",
-    image: "/images/products/product-5.png",
+    image: "/images/products/hair-serum.png",
   },
   {
     id: "wash-day-calm",
