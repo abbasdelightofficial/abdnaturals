@@ -278,7 +278,11 @@ export default function PendantNavbar() {
               {...(!isWide ? { popover: "auto" } : {})}
             >
               {PENDANT_LINKS.map((item) => {
-                const isActive = !item.external && pathname === item.href;
+                const isActive =
+                  !item.external &&
+                  (item.href === "/"
+                    ? pathname === "/"
+                    : pathname.startsWith(item.href));
 
                 const medallionClasses = isActive
                   ? "pendant-medallion relative w-[80px] h-[80px] xl:w-[86px] xl:h-[86px] rounded-full bg-[#143725] text-[#FAF7F0] border border-[#b8933b]/70 ring-1 ring-inset ring-[#e4c475]/35 shadow-[0_16px_34px_-10px_rgba(20,55,37,0.34)] flex flex-col items-center justify-center px-2 text-center hover:scale-[1.07] hover:shadow-[0_20px_40px_-10px_rgba(20,55,37,0.42)]"

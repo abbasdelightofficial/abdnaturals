@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import Navbar from "@/components/Navbar";
+import PendantNavbar from "@/components/PendantNavbar";
 import Footer from "@/components/Footer";
 import { SITE_CONFIG, getWhatsAppLink } from "@/lib/constants";
 
@@ -30,11 +30,11 @@ My Question/Note: ${formData.message}`;
 
   return (
     <div className="min-h-screen bg-[#FAF7F0] flex flex-col selection:bg-[#d8e8dc] selection:text-[#173a28]">
-      <Navbar />
+      <PendantNavbar />
 
       <main className="flex-1">
         {/* Contact Header */}
-        <section className="relative py-14 sm:py-20 border-b border-[#ece6d8]/80 text-center overflow-hidden">
+        <section className="relative pt-4 pb-14 sm:pt-6 sm:pb-16 border-b border-[#ece6d8]/80 text-center overflow-hidden">
           <div 
             className="pointer-events-none absolute top-10 left-1/2 -translate-x-1/2 w-[600px] h-[500px] bg-[#f2e9cb]/30 rounded-full blur-3xl -z-10"
             aria-hidden="true" 

@@ -3,17 +3,17 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import Navbar from "@/components/Navbar";
+import PendantNavbar from "@/components/PendantNavbar";
 import Footer from "@/components/Footer";
 
 export default function AboutPage() {
   return (
     <div className="min-h-screen bg-[#FAF7F0] flex flex-col selection:bg-[#d8e8dc] selection:text-[#173a28]">
-      <Navbar />
+      <PendantNavbar />
 
       <main className="flex-1">
         {/* About Hero */}
-        <section className="relative py-16 sm:py-24 border-b border-[#ece6d8]/80 overflow-hidden">
+        <section className="relative pt-4 pb-14 sm:pt-6 sm:pb-20 border-b border-[#ece6d8]/80 overflow-hidden">
           <div 
             className="pointer-events-none absolute top-10 left-10 w-[500px] h-[500px] bg-[#eef4ea]/50 rounded-full blur-3xl -z-10"
             aria-hidden="true" 

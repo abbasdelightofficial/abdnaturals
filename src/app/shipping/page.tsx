@@ -1,15 +1,15 @@
 "use client";
 
 import React from "react";
-import Navbar from "@/components/Navbar";
+import PendantNavbar from "@/components/PendantNavbar";
 import Footer from "@/components/Footer";
 
 export default function ShippingPage() {
   return (
     <div className="min-h-screen bg-[#FAF7F0] flex flex-col selection:bg-[#d8e8dc] selection:text-[#173a28]">
-      <Navbar />
+      <PendantNavbar />
 
-      <main className="flex-1 py-14 sm:py-20">
+      <main className="flex-1 pt-4 pb-16 sm:pt-6 sm:pb-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="mb-10 text-center">
