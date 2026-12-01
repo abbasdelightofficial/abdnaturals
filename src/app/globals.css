@@ -4,6 +4,20 @@
   :root {
     --font-serif: 'Playfair Display', Georgia, Cambria, serif;
     --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --spring-easing: cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  @supports (transition-timing-function: linear(0, 1)) {
+    :root {
+      --spring-easing: linear(
+        0, 0.016 0.5%, 0.06 1%, 0.226 2%, 1.116 5.4%, 1.375 6.6%, 1.527 7.7%,
+        1.585 8.8%, 1.559 9.8%, 1.458 10.9%, 0.937 14.3%, 0.784 15.5%,
+        0.693 16.6%, 0.657 17.7%, 0.729 19.8%, 1.042 23.3%, 1.182 25.6%,
+        1.201 26.7%, 1.156 28.8%, 0.977 32.2%, 0.894 34.5%, 0.882 35.6%,
+        0.907 37.7%, 1.045 42.4%, 1.069 44.5%, 0.979 50.9%, 0.96 53.4%,
+        1.013 59.9%, 1.024 62.3%, 0.986 71.2%, 1.008 79.9%, 0.995 88.9%, 1
+      );
+    }
   }
 
   body {
@@ -17,7 +31,199 @@
   }
 }
 
-/* Custom smooth transitions and utility */
 html {
   scroll-behavior: smooth;
+}
+
+/* =========================================================
+   Dangling Medallion Navigation (Homepage Hero Header)
+   ========================================================= */
+
+@keyframes pendant-drop-settle {
+  0% {
+    opacity: 0;
+    transform: translateY(-22px) rotate(var(--pendant-tilt, -4deg));
+  }
+  42% {
+    opacity: 1;
+    transform: translateY(2px) rotate(calc(var(--pendant-tilt, -4deg) * -0.55));
+  }
+  70% {
+    transform: translateY(-1px) rotate(calc(var(--pendant-tilt, -4deg) * 0.25));
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes pendant-pendulum-nudge {
+  0% {
+    transform: rotate(0deg);
+  }
+  30% {
+    transform: rotate(-3.2deg);
+  }
+  65% {
+    transform: rotate(2deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.pendant-header .pendant-menu-btn {
+  anchor-name: --pendant-menu-btn;
+}
+
+/* Collapsed Mobile Popover Styles */
+.pendant-header .pendant-nav-list[popover] {
+  position: fixed;
+  inset: auto;
+  inset-block-start: 6.25rem;
+  inset-block-start: anchor(--pendant-menu-btn bottom);
+  inset-inline-end: 1rem;
+  inline-size: min(84dvw, 21rem);
+  max-inline-size: calc(100dvw - 2rem);
+  block-size: fit-content;
+  max-block-size: calc(100dvh - 7.5rem);
+  margin-block-start: 0.75rem;
+  padding: 1.25rem;
+  border-radius: 1.5rem;
+  border: 1px solid #e2dac9;
+  background-color: rgba(252, 249, 242, 0.96);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 24px 50px -12px rgba(20, 55, 37, 0.22);
+  overflow: auto;
+  z-index: 60;
+}
+
+.pendant-header .pendant-nav-list[popover]:is(:popover-open, .\:popover-open) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  justify-items: center;
+  gap: 0.85rem;
+}
+
+.pendant-header .pendant-nav-list[popover]::backdrop {
+  background-color: rgba(20, 55, 37, 0.16);
+  backdrop-filter: blur(2px);
+}
+
+@supports not selector(:popover-open) {
+  .pendant-header .pendant-nav-list[popover]:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pendant-header .pendant-nav-list[popover] {
+    opacity: 0;
+    translate: 0 -8px;
+    transition:
+      opacity 0.24s ease-out,
+      translate 0.24s ease-out,
+      display 0.24s,
+      overlay 0.24s;
+    transition-behavior: allow-discrete;
+  }
+
+  .pendant-header .pendant-nav-list[popover]:is(:popover-open, .\:popover-open) {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  @starting-style {
+    .pendant-header .pendant-nav-list[popover]:is(:popover-open, .\:popover-open) {
+      opacity: 0;
+      translate: 0 -8px;
+    }
+  }
+}
+
+/* Wide Inline Dangling Constellation */
+.pendant-header.is-wide .pendant-inner {
+  min-height: 192px;
+}
+
+.pendant-header.is-wide .pendant-menu-btn-wrap {
+  display: none;
+}
+
+.pendant-header.is-wide .pendant-nav-list {
+  position: static;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 1.5rem;
+  inline-size: auto;
+  max-inline-size: none;
+  block-size: auto;
+  max-block-size: none;
+  overflow: visible;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+
+.pendant-header.is-wide .pendant-nav-list::backdrop {
+  display: none;
+}
+
+/* Avoid measuring transitions during layout width checks */
+.pendant-header.is-measuring * {
+  transition: none !important;
+}
+
+/* Dangling string & medallion physics */
+.pendant-item {
+  transform-origin: top center;
+}
+
+.pendant-medallion {
+  transition:
+    transform 0.65s var(--spring-easing),
+    box-shadow 0.35s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pendant-header.is-wide .pendant-item {
+    --stagger-step: 0.08s;
+    animation: pendant-drop-settle 1.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @supports (animation-delay: calc(sibling-index() * 0.1s)) {
+    .pendant-header.is-wide .pendant-item {
+      animation-delay: calc((sibling-index() - 1) * var(--stagger-step));
+    }
+  }
+
+  @supports not (animation-delay: calc(sibling-index() * 0.1s)) {
+    .pendant-header.is-wide .pendant-item:nth-child(1) { animation-delay: 0s; }
+    .pendant-header.is-wide .pendant-item:nth-child(2) { animation-delay: 0.08s; }
+    .pendant-header.is-wide .pendant-item:nth-child(3) { animation-delay: 0.16s; }
+    .pendant-header.is-wide .pendant-item:nth-child(4) { animation-delay: 0.24s; }
+    .pendant-header.is-wide .pendant-item:nth-child(5) { animation-delay: 0.32s; }
+    .pendant-header.is-wide .pendant-item:nth-child(6) { animation-delay: 0.4s; }
+  }
+
+  .pendant-swing:has(.pendant-link:hover),
+  .pendant-swing:has(.pendant-link:focus-visible) {
+    animation: pendant-pendulum-nudge 0.9s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pendant-medallion {
+    transition:
+      box-shadow 0.2s ease,
+      border-color 0.2s ease,
+      background-color 0.2s ease;
+  }
 }

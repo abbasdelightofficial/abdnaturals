@@ -6,7 +6,7 @@ import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-[#FAF7F0] pt-6 pb-16 lg:py-16">
+    <section className="relative overflow-hidden bg-[#FAF7F0] pt-2 pb-16 lg:pt-4 lg:pb-20">
       
       {/* Subtle organic background ambient glow */}
       <div 
@@ -144,15 +144,15 @@ export default function Hero() {
 
           </div>
 
-          {/* Right Column: Natural Afro Model - Prominently enlarged and elevated to eliminate dead space */}
-          <div className="lg:col-span-6 flex justify-center lg:justify-end items-center lg:-mt-8 xl:-mt-12">
+          {/* Right Column: Natural Afro Model */}
+          <div className="lg:col-span-6 flex justify-center lg:justify-end items-center">
             <div className="relative w-full max-w-[650px] sm:max-w-[720px] lg:max-w-[820px] xl:max-w-[900px]">
               <Image
                 src="/images/hero-model-afro.png"
                 alt="Woman with healthy, voluminous natural afro curls"
                 width={625}
                 height={350}
-                className="w-full h-auto object-contain select-none scale-105 sm:scale-115 lg:scale-125 xl:scale-130 origin-center lg:origin-top-right drop-shadow-sm"
+                className="w-full h-auto object-contain select-none scale-105 sm:scale-110 lg:scale-115 xl:scale-120 origin-center lg:origin-right drop-shadow-sm"
                 priority
               />
             </div>
