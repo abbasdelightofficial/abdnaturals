@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import PendantNavbar from "@/components/PendantNavbar";
 import Footer from "@/components/Footer";
 import { getWhatsAppLink } from "@/lib/constants";
 
@@ -89,9 +88,7 @@ export default function JournalPage() {
       : journalPosts.filter((post) => post.categoryFilter === selectedFilter);
 
   return (
-    <div className="min-h-screen bg-[#FAF7F0] flex flex-col selection:bg-[#d8e8dc] selection:text-[#173a28]">
-      <PendantNavbar />
-
+    <div className="flex-1 bg-[#FAF7F0] flex flex-col">
       <main className="flex-1">
         {/* Hero */}
         <section className="relative pt-4 pb-14 sm:pt-6 sm:pb-16 border-b border-[#ece6d8]/80 overflow-hidden text-center">

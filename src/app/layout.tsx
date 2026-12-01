@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PendantNavbar from "@/components/PendantNavbar";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -21,7 +22,8 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="min-h-screen antialiased bg-[#FAF7F0] text-[#1E2922]">
+      <body className="min-h-screen flex flex-col antialiased bg-[#FAF7F0] text-[#1E2922] selection:bg-[#d8e8dc] selection:text-[#173a28]">
+        <PendantNavbar />
         {children}
       </body>
     </html>

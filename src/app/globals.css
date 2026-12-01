@@ -189,7 +189,8 @@ html {
     transform 0.65s var(--spring-easing),
     box-shadow 0.35s ease,
     border-color 0.3s ease,
-    background-color 0.3s ease;
+    background-color 0.35s ease,
+    color 0.35s ease;
 }
 
 @media (prefers-reduced-motion: no-preference) {
