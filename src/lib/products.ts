@@ -17,7 +17,23 @@ export interface ProductItem {
   bestFor: string;
   howToUse: string;
   pricing: string;
+  priceNumber: number;
   image: string;
+}
+
+export interface ProductCombo {
+  id: string;
+  badge: string;
+  title: string;
+  description: string;
+  includes: string[];
+  images: string[];
+  pricing: string;
+  priceNumber: number;
+}
+
+export function formatNaira(amount: number): string {
+  return `₦${amount.toLocaleString("en-NG")}`;
 }
 
 export const PRODUCTS: ProductItem[] = [
@@ -36,6 +52,7 @@ export const PRODUCTS: ProductItem[] = [
     howToUse:
       "After applying water or Leave In Conditioner, rub a small amount between your palms and smooth from the middle of your hair down to the ends.",
     pricing: "₦2,500",
+    priceNumber: 2500,
     image: "/images/products/hair-butter.png",
   },
   {
@@ -53,6 +70,7 @@ export const PRODUCTS: ProductItem[] = [
     howToUse:
       "Wet your hair well with warm water, massage gently into your scalp in small sections, and rinse clean.",
     pricing: "₦2,000",
+    priceNumber: 2000,
     image: "/images/products/shampoo.png",
   },
   {
@@ -70,6 +88,7 @@ export const PRODUCTS: ProductItem[] = [
     howToUse:
       "Smooth generously through damp hair from roots to ends. Comb gently with your fingers or a wide comb before applying Hair Butter.",
     pricing: "₦2,000",
+    priceNumber: 2000,
     image: "/images/products/leave-in.png",
   },
   {
@@ -87,6 +106,7 @@ export const PRODUCTS: ProductItem[] = [
     howToUse:
       "Apply evenly after shampooing, gently comb through in the shower, leave on for 5 to 10 minutes, then rinse clean.",
     pricing: "₦2,000",
+    priceNumber: 2000,
     image: "/images/products/rinse-out.png",
   },
   {
@@ -104,6 +124,7 @@ export const PRODUCTS: ProductItem[] = [
     howToUse:
       "Part your hair and apply 2 to 3 drops onto your scalp and edges three times a week. Massage gently with your fingertips for a few minutes.",
     pricing: "₦2,500",
+    priceNumber: 2500,
     image: "/images/products/hair-serum.png",
   },
   {
@@ -112,7 +133,7 @@ export const PRODUCTS: ProductItem[] = [
     size: "250ML PUMP",
     category: "SCALP RELIEF",
     categoryFilter: "cleansers",
-    title: "Anti-Dandruff Shampoo",
+    title: "Anti Dandruff Shampoo",
     shortDescription:
       "Cleanses, calms, and protects your scalp to clear flakes without stripping your hair.",
     description:
@@ -121,6 +142,7 @@ export const PRODUCTS: ProductItem[] = [
     howToUse:
       "Apply straight to your wet scalp, massage gently for 2 to 3 minutes, then rinse well with warm water.",
     pricing: "₦3,000",
+    priceNumber: 3000,
     image: "/images/products/anti-dandruff.png",
   },
   {
@@ -137,7 +159,8 @@ export const PRODUCTS: ProductItem[] = [
     bestFor: "Defined curls, neat edges, twists, and sleek styles",
     howToUse:
       "Smooth through damp hair with your fingers or a brush to define your curls or lay your edges neatly. Let air dry.",
-    pricing: "Price on Request",
+    pricing: "₦3,000",
+    priceNumber: 3000,
     image: "/images/products/styling-gel.png",
   },
   {
@@ -155,7 +178,77 @@ export const PRODUCTS: ProductItem[] = [
     howToUse:
       "Rub a small amount onto your hair and scalp whenever your hair feels dry to keep it soft, shiny, and protected.",
     pricing: "₦1,000",
+    priceNumber: 1000,
     image: "/images/products/hair-food.png",
+  },
+  {
+    id: "hair-mist",
+    routineStep: 9,
+    size: "250ML SPRAY",
+    category: "REFRESH & HYDRATE",
+    categoryFilter: "serums",
+    title: "Hair Mist",
+    shortDescription:
+      "Light daily spray that refreshes dry curls and adds instant moisture anytime.",
+    description:
+      "A refreshing spray that wakes up dry hair in seconds. Use it before combing, styling, or applying butter so your curls stay soft and hydrated all day.",
+    bestFor: "Dry curls, morning refresh, braids, and protective styles",
+    howToUse:
+      "Spray lightly over dry or braided hair whenever it needs moisture, then follow with Leave In Conditioner or Hair Serum.",
+    pricing: "₦1,000",
+    priceNumber: 1000,
+    image: "/images/products/hair-mist.png",
+  },
+];
+
+export const COMBOS: ProductCombo[] = [
+  {
+    id: "combo-moisturizing",
+    badge: "Daily Moisture Set",
+    title: "Moisturizing Combo",
+    description:
+      "Everything you need to keep dry curls soft, hydrated, and shiny all week.",
+    includes: ["Hair Mist", "Leave In Conditioner", "Botanical Hair Serum"],
+    images: [
+      "/images/products/hair-mist.png",
+      "/images/products/leave-in.png",
+      "/images/products/hair-serum.png",
+    ],
+    pricing: "₦5,500",
+    priceNumber: 5500,
+  },
+  {
+    id: "combo-wash-day",
+    badge: "Complete Wash Set",
+    title: "Wash Day Combo",
+    description:
+      "Cleanse, soften, and detangle your hair easily from start to finish on wash day.",
+    includes: [
+      "Gentle Botanical Shampoo",
+      "Rinse Out Conditioner",
+      "Leave In Conditioner",
+    ],
+    images: [
+      "/images/products/shampoo.png",
+      "/images/products/rinse-out.png",
+      "/images/products/leave-in.png",
+    ],
+    pricing: "₦6,000",
+    priceNumber: 6000,
+  },
+  {
+    id: "combo-anti-dandruff",
+    badge: "Scalp Relief Set",
+    title: "Anti Dandruff Combo",
+    description:
+      "Clears flakes and calms an itchy scalp while keeping your curls soft and moisturized.",
+    includes: ["Anti Dandruff Shampoo", "Whipped Natural Hair Butter"],
+    images: [
+      "/images/products/anti-dandruff.png",
+      "/images/products/hair-butter.png",
+    ],
+    pricing: "₦5,500",
+    priceNumber: 5500,
   },
 ];
 

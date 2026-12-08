@@ -3,17 +3,35 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Footer from "@/components/Footer";
-import { PRODUCTS, ROUTINE_STEPS } from "@/lib/products";
+import { COMBOS, PRODUCTS, ROUTINE_STEPS } from "@/lib/products";
 import { getWhatsAppLink } from "@/lib/constants";
+import { useCart } from "@/components/CartContext";
 
 export default function ShopPage() {
   const [selectedFilter, setSelectedFilter] = useState("all");
   const [expandedUsageId, setExpandedUsageId] = useState<string | null>(null);
+  const [justAddedId, setJustAddedId] = useState<string | null>(null);
+  const { addItem, openBag } = useCart();
 
   const filtered =
     selectedFilter === "all"
       ? PRODUCTS
       : PRODUCTS.filter((p) => p.categoryFilter === selectedFilter);
+
+  const handleAddToBag = (item: {
+    id: string;
+    title: string;
+    subtitle: string;
+    price: number;
+    image: string;
+    isCombo?: boolean;
+  }) => {
+    addItem(item);
+    setJustAddedId(item.id);
+    setTimeout(() => {
+      setJustAddedId((current) => (current === item.id ? null : current));
+    }, 1400);
+  };
 
   const fullRoutineWhatsappUrl = getWhatsAppLink(
     "Hello ABD Naturals! I would like to order the Complete 5 Step Hair Care Routine (Shampoo, Rinse Out Conditioner, Leave In Conditioner, Hair Butter, and Hair Serum). Please share total price and delivery details."
@@ -39,28 +57,159 @@ export default function ShopPage() {
             </h1>
 
             <p className="text-sm sm:text-base text-[#4a584c] max-w-2xl mx-auto leading-relaxed">
-              Made to take the stress out of natural hair care. Gentle everyday products that keep your hair soft, clean, and healthy.
+              Add your favorite products or combos to your shopping bag, then send your full order straight to WhatsApp in one tap.
             </p>
 
             {/* Easy Ordering Banner */}
             <div className="mt-8 inline-flex items-center gap-3 bg-[#ede7dc]/80 border border-[#ddd5c5] rounded-full px-5 py-2.5 text-xs text-[#204932] shadow-2xs">
               <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
               <span className="font-medium">
-                Easy WhatsApp Orders: Get free friendly hair advice with every order.
+                Add multiple items to your bag and check out easily on WhatsApp.
               </span>
             </div>
           </div>
         </section>
 
+        {/* Ready-Made Combos Section */}
+        <section
+          id="combos"
+          className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 pb-6"
+        >
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+            <div>
+              <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#3e5241] mb-2">
+                Curated Sets
+              </div>
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#143725]">
+                Ready Made Hair Care Combos
+              </h2>
+              <p className="text-xs sm:text-sm text-[#526154] mt-1">
+                Matched sets built around your exact hair goal.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={openBag}
+              className="self-start sm:self-auto inline-flex items-center gap-2 text-xs font-semibold text-[#163826] bg-white hover:bg-[#f3eee2] border border-[#dfd8c7] px-4 py-2 rounded-full transition-colors cursor-pointer"
+            >
+              <span>Open Shopping Bag</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {COMBOS.map((combo) => {
+              const isAdded = justAddedId === combo.id;
+              return (
+                <div
+                  key={combo.id}
+                  id={combo.id}
+                  className="bg-white rounded-2xl p-5 sm:p-6 border border-[#e6dfd1] shadow-2xs hover:shadow-md hover:border-[#d4caba] transition-all flex flex-col justify-between"
+                >
+                  <div>
+                    {/* Mini Collage of Included Products */}
+                    <div
+                      className={`grid ${
+                        combo.images.length === 2
+                          ? "grid-cols-2"
+                          : "grid-cols-3"
+                      } gap-2 mb-5 p-2 rounded-2xl bg-[#f6eee2] border border-[#ebe1cf]`}
+                    >
+                      {combo.images.map((src, idx) => (
+                        <div
+                          key={`${combo.id}-img-${idx}`}
+                          className="relative aspect-square rounded-xl overflow-hidden bg-white"
+                        >
+                          <Image
+                            src={src}
+                            alt={combo.includes[idx] || combo.title}
+                            fill
+                            className="object-cover"
+                            sizes="(max-width: 768px) 33vw, 120px"
+                          />
+                        </div>
+                      ))}
+                    </div>
+
+                    <div className="inline-block bg-[#d7e9db] text-[#19402a] text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full mb-2.5">
+                      {combo.badge}
+                    </div>
+
+                    <h3 className="font-serif text-xl font-bold text-[#143725] mb-2">
+                      {combo.title}
+                    </h3>
+
+                    <p className="text-xs text-[#556658] leading-relaxed mb-4">
+                      {combo.description}
+                    </p>
+
+                    <div className="bg-[#FAF7F0] rounded-xl p-3.5 mb-5 border border-[#ede7d8]">
+                      <div className="text-[10px] font-bold uppercase tracking-wider text-[#617462] mb-1.5">
+                        Inside This Combo
+                      </div>
+                      <ul className="space-y-1 text-xs text-[#2d3e31] font-medium">
+                        {combo.includes.map((itemName) => (
+                          <li key={itemName} className="flex items-center gap-2">
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#b8933b] flex-shrink-0" />
+                            <span>{itemName}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div className="pt-3 border-t border-[#f1ebe0]">
+                    <div className="flex items-center justify-between mb-3 text-xs">
+                      <span className="text-[#718273] uppercase font-bold tracking-wider">
+                        Combo Price
+                      </span>
+                      <span className="text-[#143725] font-bold text-sm">
+                        {combo.pricing}
+                      </span>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() =>
+                        handleAddToBag({
+                          id: combo.id,
+                          title: combo.title,
+                          subtitle: combo.includes.join(" + "),
+                          price: combo.priceNumber,
+                          image: combo.images[0],
+                          isCombo: true,
+                        })
+                      }
+                      className={`w-full inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold py-3 px-4 rounded-xl shadow-xs transition-all cursor-pointer ${
+                        isAdded
+                          ? "bg-[#d7e9db] text-[#143725]"
+                          : "bg-[#163826] hover:bg-[#102b1d] text-white hover:shadow"
+                      }`}
+                    >
+                      <span>{isAdded ? "Added to Bag ✓" : "Add Combo to Bag"}</span>
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
         {/* Filter Pills */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+          <div className="text-center mb-5">
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#143725]">
+              Single Products
+            </h2>
+          </div>
+
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
             {[
               { id: "all", label: `All Products (${PRODUCTS.length})` },
               { id: "sealants", label: "Butters & Hair Food" },
               { id: "conditioners", label: "Conditioners" },
               { id: "cleansers", label: "Shampoos" },
-              { id: "serums", label: "Hair Serum" },
+              { id: "serums", label: "Mist & Serum" },
               { id: "styling", label: "Styling Gel" },
             ].map((tab) => (
               <button
@@ -80,13 +229,14 @@ export default function ShopPage() {
         </section>
 
         {/* Product Grid */}
-        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {filtered.map((product) => {
               const whatsappOrderUrl = getWhatsAppLink(
-                `Hello ABD Naturals, I would like to order: ${product.title} (${product.size}). Can you provide price and delivery details?`
+                `Hello ABD Naturals, I would like to order: ${product.title} (${product.size}) at ${product.pricing}. Please share delivery details.`
               );
               const isUsageOpen = expandedUsageId === product.id;
+              const isAdded = justAddedId === product.id;
 
               return (
                 <div
@@ -95,7 +245,7 @@ export default function ShopPage() {
                   className="scroll-mt-28 bg-white rounded-2xl p-5 sm:p-6 border border-[#e6dfd1] shadow-2xs hover:shadow-md hover:border-[#d4caba] transition-all flex flex-col justify-between group"
                 >
                   <div>
-                    {/* Image Box - Filling the card attractively with high-resolution presentation */}
+                    {/* Image Box */}
                     <div className="relative w-full aspect-[4/3] sm:aspect-[1/1] rounded-2xl overflow-hidden mb-5 bg-[#f6eee2] border border-[#ebe1cf] shadow-2xs">
                       <span className="absolute top-3 left-3 z-10 bg-white/95 backdrop-blur-xs text-[10px] font-bold text-[#4a5c4b] tracking-wider uppercase px-2.5 py-1 rounded shadow-xs border border-[#eae3d5]">
                         {product.size}
@@ -120,9 +270,9 @@ export default function ShopPage() {
                     </div>
 
                     {/* Title */}
-                    <h2 className="font-serif text-lg sm:text-xl font-bold text-[#143725] leading-snug mb-2.5">
+                    <h3 className="font-serif text-lg sm:text-xl font-bold text-[#143725] leading-snug mb-2.5">
                       {product.title}
-                    </h2>
+                    </h3>
 
                     {/* Description */}
                     <p className="text-xs sm:text-[13px] text-[#556658] leading-relaxed mb-4">
@@ -131,7 +281,9 @@ export default function ShopPage() {
 
                     {/* Product Details Specs */}
                     <div className="bg-[#FAF7F0] rounded-xl p-3.5 mb-4 border border-[#ede7d8] text-xs">
-                      <span className="font-semibold text-[#143725]">Best For: </span>
+                      <span className="font-semibold text-[#143725]">
+                        Best For:{" "}
+                      </span>
                       <span className="text-[#556658]">{product.bestFor}</span>
                     </div>
 
@@ -159,30 +311,43 @@ export default function ShopPage() {
                   </div>
 
                   {/* Order Footer */}
-                  <div className="pt-3 border-t border-[#f1ebe0]">
-                    <div className="flex items-center justify-between mb-3 text-xs">
+                  <div className="pt-3 border-t border-[#f1ebe0] space-y-2.5">
+                    <div className="flex items-center justify-between text-xs">
                       <span className="text-[#718273] uppercase font-bold tracking-wider">
-                        Pricing
+                        Price
                       </span>
-                      <span className="text-[#143725] font-semibold">
+                      <span className="text-[#143725] font-bold text-sm">
                         {product.pricing}
                       </span>
                     </div>
+
+                    <button
+                      type="button"
+                      onClick={() =>
+                        handleAddToBag({
+                          id: product.id,
+                          title: product.title,
+                          subtitle: product.size,
+                          price: product.priceNumber,
+                          image: product.image,
+                        })
+                      }
+                      className={`w-full inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold py-3 px-4 rounded-xl shadow-xs transition-all cursor-pointer ${
+                        isAdded
+                          ? "bg-[#d7e9db] text-[#143725]"
+                          : "bg-[#163826] hover:bg-[#102b1d] text-white hover:shadow"
+                      }`}
+                    >
+                      <span>{isAdded ? "Added to Bag ✓" : "Add to Bag"}</span>
+                    </button>
 
                     <a
                       href={whatsappOrderUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full inline-flex items-center justify-center gap-2 bg-[#163826] hover:bg-[#102b1d] text-white text-xs sm:text-sm font-semibold py-3 px-4 rounded-xl shadow-xs hover:shadow transition-all"
+                      className="w-full inline-flex items-center justify-center gap-1.5 text-[11px] font-semibold text-[#526154] hover:text-[#143725] py-1 transition-colors"
                     >
-                      <svg
-                        className="w-4 h-4 text-[#25D366] fill-current"
-                        viewBox="0 0 24 24"
-                        aria-hidden="true"
-                      >
-                        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
-                      </svg>
-                      <span>Order via WhatsApp</span>
+                      <span>Or order directly on WhatsApp →</span>
                     </a>
                   </div>
                 </div>
