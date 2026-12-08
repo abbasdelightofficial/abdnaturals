@@ -65,6 +65,7 @@ const PENDANT_LINKS: PendantLinkItem[] = [
 
 export default function PendantNavbar() {
   const pathname = usePathname();
+  const isHome = pathname === "/";
   const menuId = useId();
   const headerRef = useRef<HTMLElement>(null);
   const innerRef = useRef<HTMLDivElement>(null);
@@ -175,7 +176,9 @@ export default function PendantNavbar() {
   return (
     <header
       ref={headerRef}
-      className={`pendant-header relative z-50 w-full bg-transparent ${
+      className={`pendant-header ${
+        isHome ? "absolute inset-x-0 top-0" : "relative"
+      } z-50 w-full bg-transparent ${
         isWide ? "is-wide" : ""
       } ${isMeasuring ? "is-measuring" : ""}`}
     >
@@ -206,10 +209,16 @@ export default function PendantNavbar() {
                 />
               </div>
               <div className="flex flex-col">
-                <span className="font-serif text-lg sm:text-xl font-bold tracking-[0.12em] text-[#163826] leading-tight">
+                <span
+                  className={`font-serif text-lg sm:text-xl font-bold tracking-[0.12em] leading-tight transition-colors ${
+                    isHome
+                      ? "text-[#FAF7F0] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]"
+                      : "text-[#163826]"
+                  }`}
+                >
                   ABD NATURALS
                 </span>
-                <span className="mt-1 h-[1.5px] w-10 bg-gradient-to-r from-[#b8933b] to-transparent rounded-full transition-all duration-300 group-hover:w-16" />
+                <span className="mt-1 h-[1.5px] w-10 bg-gradient-to-r from-[#e4c475] to-transparent rounded-full transition-all duration-300 group-hover:w-16" />
               </div>
             </Link>
           </div>
@@ -341,12 +350,20 @@ export default function PendantNavbar() {
                       {isWide && (
                         <>
                           <div
-                            className="w-px bg-gradient-to-b from-[#163826]/10 via-[#8e7438]/45 to-[#b8933b]/80"
+                            className={`w-px ${
+                              isHome
+                                ? "bg-gradient-to-b from-[#e4c475]/25 via-[#e4c475]/70 to-[#e4c475]"
+                                : "bg-gradient-to-b from-[#163826]/10 via-[#8e7438]/45 to-[#b8933b]/80"
+                            }`}
                             style={{ height: `${item.threadHeight}px` }}
                             aria-hidden="true"
                           />
                           <div
-                            className="w-2 h-2 rounded-full border-[1.5px] border-[#b8933b] bg-[#FAF7F0] -mb-[1px] z-10 shadow-2xs"
+                            className={`w-2 h-2 rounded-full border-[1.5px] -mb-[1px] z-10 shadow-2xs ${
+                              isHome
+                                ? "border-[#e4c475] bg-[#143725]"
+                                : "border-[#b8933b] bg-[#FAF7F0]"
+                            }`}
                             aria-hidden="true"
                           />
                         </>
