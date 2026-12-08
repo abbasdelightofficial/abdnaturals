@@ -23,12 +23,12 @@ interface ChatMessage {
 }
 
 const QUICK_TOPICS = [
+  "Hair breakage",
   "Dry hair",
   "Dandruff / itchy scalp",
+  "Edges not growing",
   "Wash day combo",
-  "All combos",
   "Product prices",
-  "Styling & edges",
 ];
 
 function getProductRec(id: string): RecommendationCard | null {
@@ -60,6 +60,40 @@ function buildHelperReply(input: string): Omit<ChatMessage, "id" | "sender"> {
   const q = input.toLowerCase();
 
   if (
+    q.includes("edge") ||
+    q.includes("hairline") ||
+    q.includes("thin") ||
+    q.includes("front hair")
+  ) {
+    const recs = [
+      getProductRec("hair-mist"),
+      getProductRec("herbal-serum"),
+    ].filter(Boolean) as RecommendationCard[];
+    return {
+      text: "To help your edges grow back healthy:\n\nPractical steps:\n• Avoid tight hairstyles, tight braids, or heavy ponytails that pull on your hairline.\n• Keep your edges hydrated and gently massage your scalp with oil 3 times a week to encourage healthy growth.\n\nRecommended products:",
+      recommendations: recs,
+    };
+  }
+
+  if (
+    q.includes("break") ||
+    q.includes("shed") ||
+    q.includes("weak") ||
+    q.includes("split") ||
+    q.includes("grow")
+  ) {
+    const recs = [
+      getProductRec("leave-in-conditioner"),
+      getProductRec("whipped-butter"),
+      getProductRec("herbal-serum"),
+    ].filter(Boolean) as RecommendationCard[];
+    return {
+      text: "To reduce hair breakage and keep your length:\n\nPractical steps:\n• Moisturize your hair regularly so it does not get dry and brittle.\n• Never comb dry hair. Soften it first with a conditioner, detangle gently in small sections from the ends up, then seal in moisture with hair butter or oil.\n\nRecommended products:",
+      recommendations: recs,
+    };
+  }
+
+  if (
     q.includes("dandruff") ||
     q.includes("flake") ||
     q.includes("itch") ||
@@ -67,10 +101,11 @@ function buildHelperReply(input: string): Omit<ChatMessage, "id" | "sender"> {
   ) {
     const recs = [
       getComboRec("combo-anti-dandruff"),
+      getComboRec("combo-wash-day"),
       getProductRec("anti-dandruff-shampoo"),
     ].filter(Boolean) as RecommendationCard[];
     return {
-      text: "For flakes or an itchy scalp, our Anti Dandruff Combo is the best choice. It pairs the Anti Dandruff Shampoo with our Whipped Natural Hair Butter so your scalp stays clean while your curls stay soft.",
+      text: "For dandruff or an itchy, flaky scalp:\n\nPractical steps:\n• Wash your hair and scalp regularly (every 1 to 2 weeks) so sweat, dirt, and product buildup do not sit on your scalp.\n• Gently massage shampoo into your scalp with your fingertips instead of scratching with your nails, and rinse very well.\n\nRecommended sets and products:",
       recommendations: recs,
     };
   }
@@ -89,7 +124,7 @@ function buildHelperReply(input: string): Omit<ChatMessage, "id" | "sender"> {
       getProductRec("whipped-butter"),
     ].filter(Boolean) as RecommendationCard[];
     return {
-      text: "Dry curls love layered moisture! Start with the Hair Mist, smooth in Leave In Conditioner, and seal with Botanical Hair Serum or Hair Butter. Our Moisturizing Combo puts the key moisture steps together for you.",
+      text: "To keep dry curls soft for days:\n\nPractical steps:\n• Moisturize in layers instead of putting oil on dry hair. Spray Hair Mist first, smooth in Leave In Conditioner, then seal with Hair Serum or Hair Butter.\n• Sleep with a satin bonnet or pillowcase so your hair does not lose moisture overnight.\n\nRecommended sets and products:",
       recommendations: recs,
     };
   }
@@ -105,7 +140,7 @@ function buildHelperReply(input: string): Omit<ChatMessage, "id" | "sender"> {
       Boolean
     ) as RecommendationCard[];
     return {
-      text: "For an easy, tangle free wash day, go for our Wash Day Combo. It includes the Gentle Botanical Shampoo, Rinse Out Conditioner, and Leave In Conditioner.",
+      text: "For a smooth, stress free wash day:\n\nPractical steps:\n• Divide your hair into 4 sections before washing so it does not tangle.\n• Focus shampoo on your scalp, apply conditioner to your strands, and detangle gently from the ends up while conditioner is in your hair.\n\nRecommended combo:",
       recommendations: recs,
     };
   }
@@ -114,7 +149,6 @@ function buildHelperReply(input: string): Omit<ChatMessage, "id" | "sender"> {
     q.includes("style") ||
     q.includes("styling") ||
     q.includes("gel") ||
-    q.includes("edge") ||
     q.includes("curl") ||
     q.includes("braid") ||
     q.includes("twist")
@@ -124,24 +158,18 @@ function buildHelperReply(input: string): Omit<ChatMessage, "id" | "sender"> {
       getProductRec("herbal-serum"),
     ].filter(Boolean) as RecommendationCard[];
     return {
-      text: "Our Styling Gel holds curls and neat edges without crunch or white flakes. Pair it with a few drops of Botanical Hair Serum to keep your roots and braids shiny and comfortable.",
+      text: "For neat, lasting styles without damaging your hair:\n\nPractical steps:\n• Always moisturize your hair before applying styling gel, and avoid pulling braids, twists, or sleek styles too tight.\n• Lightly oil your scalp while wearing protective styles so it stays comfortable.\n\nRecommended products:",
       recommendations: recs,
     };
   }
 
-  if (
-    q.includes("grow") ||
-    q.includes("break") ||
-    q.includes("weak") ||
-    q.includes("food") ||
-    q.includes("thin")
-  ) {
+  if (q.includes("food")) {
     const recs = [
       getProductRec("hair-food"),
-      getProductRec("herbal-serum"),
+      getProductRec("leave-in-conditioner"),
     ].filter(Boolean) as RecommendationCard[];
     return {
-      text: "To strengthen weak strands and reduce breakage, use Hair Food for daily nourishment and massage Botanical Hair Serum onto your scalp and edges 3 times a week.",
+      text: "For daily nourishment and softness:\n\nPractical steps:\n• Apply a small amount of Hair Food onto damp hair and ends after moisturizing so your strands stay soft without heavy buildup.\n\nRecommended products:",
       recommendations: recs,
     };
   }
@@ -151,7 +179,7 @@ function buildHelperReply(input: string): Omit<ChatMessage, "id" | "sender"> {
       Boolean
     ) as RecommendationCard[];
     return {
-      text: "We have 3 ready made combos designed for common hair goals. You can add any combo straight to your bag below:",
+      text: "We have 3 ready made combos designed for common hair goals. Pick the set that matches your routine and add it straight to your bag:",
       recommendations: recs,
     };
   }
@@ -184,7 +212,7 @@ function buildHelperReply(input: string): Omit<ChatMessage, "id" | "sender"> {
   }
 
   return {
-    text: "I can help you pick the right products for dry hair, dandruff, wash day, styling, combos, or prices. Try tapping one of the topics below, or chat directly with our team on WhatsApp!",
+    text: "I can help you with hair breakage, dry hair, dandruff, growing your edges, wash day routines, combos, or prices. Tap one of the topics below or chat directly with our team on WhatsApp!",
   };
 }
 
