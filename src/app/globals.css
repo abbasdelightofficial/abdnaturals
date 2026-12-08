@@ -78,6 +78,7 @@ html {
 
 /* Collapsed Mobile Popover Styles */
 .pendant-header .pendant-nav-list[popover] {
+  pointer-events: auto;
   position: fixed;
   inset: auto;
   inset-block-start: 6.25rem;

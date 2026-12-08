@@ -74,7 +74,11 @@ export default function PendantNavbar() {
   const [isWide, setIsWide] = useState(false);
   const [isMeasuring, setIsMeasuring] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [pastHomeHero, setPastHomeHero] = useState(false);
   const isWideRef = useRef(false);
+
+  const isOverDarkHero = isHome && !pastHomeHero;
 
   const measureLayout = () => {
     const header = headerRef.current;
@@ -151,6 +155,23 @@ export default function PendantNavbar() {
     };
   }, []);
 
+  useEffect(() => {
+    const updateScrollState = () => {
+      const y = window.scrollY;
+      setIsScrolled(y > 24);
+      setPastHomeHero(y > window.innerHeight * 0.72);
+    };
+
+    updateScrollState();
+    window.addEventListener("scroll", updateScrollState, { passive: true });
+    window.addEventListener("resize", updateScrollState, { passive: true });
+
+    return () => {
+      window.removeEventListener("scroll", updateScrollState);
+      window.removeEventListener("resize", updateScrollState);
+    };
+  }, [pathname]);
+
   const handleMenuFallbackClick = () => {
     const list = listRef.current;
     if (!list || Object.hasOwn(HTMLElement.prototype, "popover")) return;
@@ -176,8 +197,8 @@ export default function PendantNavbar() {
   return (
     <header
       ref={headerRef}
-      className={`pendant-header ${
-        isHome ? "absolute inset-x-0 top-0" : "relative"
+      className={`pendant-header pointer-events-none ${
+        isHome ? "fixed inset-x-0 top-0" : "sticky top-0"
       } z-50 w-full bg-transparent ${
         isWide ? "is-wide" : ""
       } ${isMeasuring ? "is-measuring" : ""}`}
@@ -194,12 +215,16 @@ export default function PendantNavbar() {
           className="pendant-inner flex items-start justify-between gap-6 min-h-[108px]"
         >
           {/* Left: Anchored Brand Signature */}
-          <div className="pt-6 sm:pt-8 flex-shrink-0">
+          <div className="pt-5 sm:pt-7 flex-shrink-0">
             <Link
               href="/"
-              className="inline-flex items-center gap-3.5 group focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#163826] rounded-full pr-2"
+              className={`pointer-events-auto inline-flex items-center gap-3.5 group focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#163826] rounded-full transition-all duration-300 ${
+                !isOverDarkHero && isScrolled
+                  ? "bg-[#FAF7F0]/90 backdrop-blur-md border border-[#e6dfd1]/85 shadow-sm px-3.5 py-1.5"
+                  : "pr-2 py-1"
+              }`}
             >
-              <div className="relative w-11 h-11 sm:w-12 sm:h-12 flex-shrink-0 transition-transform duration-500 group-hover:scale-105">
+              <div className="relative w-10 h-10 sm:w-11 sm:h-11 flex-shrink-0 transition-transform duration-500 group-hover:scale-105">
                 <Image
                   src="/images/abdlogo-removebg-preview.png"
                   alt="ABD Naturals Logo"
@@ -211,7 +236,7 @@ export default function PendantNavbar() {
               <div className="flex flex-col">
                 <span
                   className={`font-serif text-lg sm:text-xl font-bold tracking-[0.12em] leading-tight transition-colors ${
-                    isHome
+                    isOverDarkHero
                       ? "text-[#FAF7F0] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]"
                       : "text-[#163826]"
                   }`}
@@ -241,7 +266,7 @@ export default function PendantNavbar() {
               />
               <button
                 type="button"
-                className="pendant-menu-btn pendant-medallion w-[68px] h-[68px] rounded-full bg-[#143725] text-[#FAF7F0] border border-[#b8933b]/55 ring-1 ring-inset ring-[#e4c475]/30 shadow-[0_12px_28px_-8px_rgba(20,55,37,0.28)] flex flex-col items-center justify-center gap-1 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#163826]"
+                className="pointer-events-auto pendant-menu-btn pendant-medallion w-[68px] h-[68px] rounded-full bg-[#143725] text-[#FAF7F0] border border-[#b8933b]/55 ring-1 ring-inset ring-[#e4c475]/30 shadow-[0_12px_28px_-8px_rgba(20,55,37,0.28)] flex flex-col items-center justify-center gap-1 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#163826]"
                 popoverTarget={menuId}
                 popoverTargetAction="toggle"
                 aria-controls={menuId}
@@ -350,8 +375,8 @@ export default function PendantNavbar() {
                       {isWide && (
                         <>
                           <div
-                            className={`w-px ${
-                              isHome
+                            className={`w-px transition-colors duration-300 ${
+                              isOverDarkHero
                                 ? "bg-gradient-to-b from-[#e4c475]/25 via-[#e4c475]/70 to-[#e4c475]"
                                 : "bg-gradient-to-b from-[#163826]/10 via-[#8e7438]/45 to-[#b8933b]/80"
                             }`}
@@ -359,8 +384,8 @@ export default function PendantNavbar() {
                             aria-hidden="true"
                           />
                           <div
-                            className={`w-2 h-2 rounded-full border-[1.5px] -mb-[1px] z-10 shadow-2xs ${
-                              isHome
+                            className={`w-2 h-2 rounded-full border-[1.5px] -mb-[1px] z-10 shadow-2xs transition-colors duration-300 ${
+                              isOverDarkHero
                                 ? "border-[#e4c475] bg-[#143725]"
                                 : "border-[#b8933b] bg-[#FAF7F0]"
                             }`}
@@ -376,7 +401,7 @@ export default function PendantNavbar() {
                           rel="noopener noreferrer"
                           aria-label="Chat with ABD Naturals on WhatsApp"
                           onClick={handleLinkClick}
-                          className={`pendant-link group/pendant ${medallionClasses} focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#163826]`}
+                          className={`pointer-events-auto pendant-link group/pendant ${medallionClasses} focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#163826]`}
                         >
                           {innerContent}
                         </a>
@@ -385,7 +410,7 @@ export default function PendantNavbar() {
                           href={item.href}
                           aria-current={isActive ? "page" : undefined}
                           onClick={handleLinkClick}
-                          className={`pendant-link group/pendant ${medallionClasses} focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#163826]`}
+                          className={`pointer-events-auto pendant-link group/pendant ${medallionClasses} focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#163826]`}
                         >
                           {innerContent}
                         </Link>
