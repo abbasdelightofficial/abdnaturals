@@ -25,42 +25,41 @@ export default function PrivacyPage() {
             
             <section>
               <h2 className="font-serif text-lg sm:text-xl font-bold text-[#143725] mb-2.5">
-                1. Our Commitment to Your Privacy
+                1. Our Promise About Your Privacy
               </h2>
               <p>
-                At ABD Naturals, we respect your privacy as much as we respect your crown. We never sell, rent, or trade your personal contact details, hair profile information, or purchasing history with external advertising brokers.
+                At ABD Naturals, we keep your personal details safe. We never sell or share your phone number, email, address, or order history with outside companies.
               </p>
             </section>
 
             <section>
               <h2 className="font-serif text-lg sm:text-xl font-bold text-[#143725] mb-2.5">
-                2. Information We Collect
+                2. Details We Collect
               </h2>
               <p>
-                When you browse our website, request a hair consultation, or order via WhatsApp, we may collect:
+                When you chat with us or place an order on WhatsApp, we only ask for:
               </p>
               <ul className="list-disc pl-5 space-y-1 mt-2">
-                <li>Your name, phone/WhatsApp number, delivery address, and email.</li>
-                <li>Your self-reported curl texture, porosity, and hair concerns so our team can provide tailored care advice.</li>
-                <li>Basic website interaction data to keep our site fast and responsive.</li>
+                <li>Your name, WhatsApp number, delivery address, and email.</li>
+                <li>Your hair type and hair goals so we can suggest the best products for you.</li>
               </ul>
             </section>
 
             <section>
               <h2 className="font-serif text-lg sm:text-xl font-bold text-[#143725] mb-2.5">
-                3. Secure Ordering &amp; WhatsApp Interactions
+                3. Safe WhatsApp Orders
               </h2>
               <p>
-                Conversations held via WhatsApp are subject to WhatsApp&apos;s end-to-end encryption. Any delivery details shared with our concierge team are strictly used for dispatching your packages and offering follow-up routine support.
+                Your WhatsApp chats stay private. We only use your delivery address and contact details to send your package and check in on how your hair is doing.
               </p>
             </section>
 
             <section>
               <h2 className="font-serif text-lg sm:text-xl font-bold text-[#143725] mb-2.5">
-                4. Contacting Our Data Officer
+                4. Questions About Your Details
               </h2>
               <p>
-                If you have questions about your stored data, or wish to update or delete your details from our records, email us anytime at <a href="mailto:abdnaturalss@gmail.com" className="text-[#143725] font-semibold underline">abdnaturalss@gmail.com</a>.
+                If you ever want to update or remove your details from our records, send us an email anytime at <a href="mailto:abdnaturalss@gmail.com" className="text-[#143725] font-semibold underline">abdnaturalss@gmail.com</a>.
               </p>
             </section>
 

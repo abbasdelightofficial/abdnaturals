@@ -16,7 +16,7 @@ export default function ShopPage() {
       : PRODUCTS.filter((p) => p.categoryFilter === selectedFilter);
 
   const fullRoutineWhatsappUrl = getWhatsAppLink(
-    "Hello ABD Naturals! I would like to order the Complete 5-Step Botanical Hair Care Routine (Shampoo, Conditioner, Leave-In, Hair Butter, and Scalp Serum). Please share bundle pricing and delivery details."
+    "Hello ABD Naturals! I would like to order the Complete 5 Step Hair Care Routine (Shampoo, Rinse Out Conditioner, Leave In Conditioner, Hair Butter, and Hair Serum). Please share total price and delivery details."
   );
 
   return (
@@ -31,22 +31,22 @@ export default function ShopPage() {
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div className="inline-flex items-center gap-2 bg-[#d7e9db] text-[#19402a] px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#c4ddc9] mb-4">
-              <span>Botanical Hair Care Catalogue</span>
+              <span>Our Product Shop</span>
             </div>
 
             <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-[#143725] tracking-tight mb-4">
-              Simple, Honest Hair Care For Thriving Coils
+              Simple, Natural Care for Happy Curls
             </h1>
 
             <p className="text-sm sm:text-base text-[#4a584c] max-w-2xl mx-auto leading-relaxed">
-              Formulated to take the frustration out of textured hair care. No harsh sulfates, no silicone coatings, just real plant nutrition that keeps your crown soft and hydrated.
+              Made to take the stress out of natural hair care. No harsh chemicals, just real plant oils and butters that keep your hair soft and healthy.
             </p>
 
-            {/* Concierge Ordering Banner */}
+            {/* Easy Ordering Banner */}
             <div className="mt-8 inline-flex items-center gap-3 bg-[#ede7dc]/80 border border-[#ddd5c5] rounded-full px-5 py-2.5 text-xs text-[#204932] shadow-2xs">
               <span className="w-2 h-2 rounded-full bg-[#25D366] animate-pulse" />
               <span className="font-medium">
-                Concierge WhatsApp Ordering: Get personalized hair advice with every order.
+                Easy WhatsApp Orders: Get free friendly hair advice with every order.
               </span>
             </div>
           </div>
@@ -58,10 +58,10 @@ export default function ShopPage() {
             {[
               { id: "all", label: `All Products (${PRODUCTS.length})` },
               { id: "sealants", label: "Butters & Hair Food" },
-              { id: "conditioners", label: "Leave-Ins & Conditioners" },
+              { id: "conditioners", label: "Conditioners" },
               { id: "cleansers", label: "Shampoos" },
-              { id: "serums", label: "Scalp Serums" },
-              { id: "styling", label: "Styling & Hold" },
+              { id: "serums", label: "Hair Serum" },
+              { id: "styling", label: "Styling Gel" },
             ].map((tab) => (
               <button
                 key={tab.id}
@@ -137,7 +137,7 @@ export default function ShopPage() {
                       </div>
                       <div>
                         <span className="font-semibold text-[#143725] block mb-1.5">
-                          Key Botanicals:
+                          Key Ingredients:
                         </span>
                         <div className="flex flex-wrap gap-1.5">
                           {product.keyIngredients.map((ing) => (
@@ -214,13 +214,13 @@ export default function ShopPage() {
             <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-8">
               <div>
                 <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#3e5241] mb-2">
-                  The Complete System
+                  Easy 5 Step Routine
                 </div>
                 <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#143725]">
-                  How All 5 Formulas Work Together
+                  How Our Main 5 Products Work Together
                 </h2>
                 <p className="text-xs sm:text-sm text-[#526154] mt-1 max-w-xl">
-                  A simple, repeatable wash-to-seal routine designed so your curls stay hydrated, soft, and protected all week.
+                  A simple wash day routine that keeps your curls soft, clean, and protected all week.
                 </p>
               </div>
 
@@ -230,7 +230,7 @@ export default function ShopPage() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-[#163826] hover:bg-[#102b1d] text-white text-xs sm:text-sm font-semibold px-6 py-3.5 rounded-full shadow-sm hover:shadow transition-all flex-shrink-0"
               >
-                <span>Order Full 5-Step Routine on WhatsApp</span>
+                <span>Order Full 5 Step Set on WhatsApp</span>
               </a>
             </div>
 

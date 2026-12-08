@@ -18,15 +18,15 @@ export default function AboutPage() {
 
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div className="inline-flex items-center gap-2 bg-[#d7e9db] text-[#19402a] px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase border border-[#c4ddc9] mb-4">
-              <span>Our Story &amp; Origins</span>
+              <span>Our Story</span>
             </div>
 
             <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-[#143725] tracking-tight mb-6">
-              Created Out of Love For Every Natural Crown
+              Made With Love for Natural Hair
             </h1>
 
             <p className="text-base sm:text-lg text-[#4a584c] leading-relaxed font-normal">
-              Managing natural hair should never feel like an endless battle against dryness, shedding, or frustration. ABD Naturals was born to give your coils the deep, honest nourishment they deserve.
+              Caring for natural hair should never feel like a struggle against dryness or breakage. ABD Naturals was created to give your curls simple, honest care that really works.
             </p>
           </div>
         </section>
@@ -40,7 +40,7 @@ export default function AboutPage() {
               <div className="relative w-full aspect-[4/3] rounded-[2rem] overflow-hidden shadow-lg border border-[#e8e2d4]">
                 <Image
                   src="/images/philosophy-apothecary.png"
-                  alt="Artisanal African botanical oils"
+                  alt="Natural African plant oils and bottles"
                   fill
                   className="object-cover"
                 />
@@ -51,7 +51,7 @@ export default function AboutPage() {
                   Rooted in Nature
                 </h4>
                 <p className="text-xs text-[#c1d9c7] leading-relaxed">
-                  Ethically crafted with organic, fair-trade African botanicals.
+                  Made with pure natural ingredients from across Africa.
                 </p>
               </div>
             </div>
@@ -63,15 +63,15 @@ export default function AboutPage() {
               </div>
 
               <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#143725] leading-tight">
-                No Gimmicks. No Broken Promises. Just Real Botanical Nutrition.
+                No Empty Promises. Just Real Natural Care.
               </h2>
 
               <p className="text-sm sm:text-base text-[#4a584c] leading-relaxed">
-                Like so many natural hair wearers, we spent years buying products that promised miracles on the label, only to leave our hair dry a few hours later. Thick creams clogged our scalps, synthetic silicones created fake shine while blocking out real water, and wash days turned into stressful chores.
+                Like many people with natural hair, we spent years buying products that promised great results, only to leave our hair dry a few hours later. Heavy creams clogged our scalps, cheap oils gave fake shine while blocking water, and wash days felt tiring.
               </p>
 
               <p className="text-sm sm:text-base text-[#4a584c] leading-relaxed">
-                We realized that healthy textured hair doesn’t need 15 complicated steps or harsh laboratory chemicals. It needs high-slip hydration to protect strands from snapping, natural humectants that draw in moisture, and time-tested plant butters that lock that moisture in for days.
+                We learned that healthy natural hair does not need 15 hard steps or harsh chemicals. It just needs gentle cleansing, creamy conditioners that make combing easy, and pure plant butters that lock softness in for days.
               </p>
 
               <div className="pt-2">
@@ -79,7 +79,7 @@ export default function AboutPage() {
                   href="/shop"
                   className="inline-flex items-center gap-2 bg-[#173a28] hover:bg-[#112d1f] text-white text-xs sm:text-sm font-semibold px-6 py-3.5 rounded-full shadow-xs hover:shadow transition-all"
                 >
-                  <span>Explore Our Formulations</span>
+                  <span>Shop Our Products</span>
                   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
                   </svg>
@@ -95,10 +95,10 @@ export default function AboutPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-2xl mx-auto mb-14">
               <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#143725] mb-3">
-                Our 3 Non-Negotiable Standards
+                Our 3 Simple Promises
               </h2>
               <p className="text-sm text-[#526154]">
-                Everything we formulate is held to the highest standard of purity and curl efficacy.
+                Every bottle we make is clean, gentle, and made to work well on natural curls.
               </p>
             </div>
 
@@ -113,7 +113,7 @@ export default function AboutPage() {
                   100% Honest Ingredients
                 </h3>
                 <p className="text-xs sm:text-[13px] text-[#556658] leading-relaxed">
-                  We never use cheap fillers, drying petroleum, or disguised parabens. Every single drop in our bottles serves a purpose for your hair and scalp.
+                  We never use cheap fillers, drying petroleum, or harsh chemicals. Every single ingredient in our bottles helps your hair and scalp.
                 </p>
               </div>
 
@@ -124,10 +124,10 @@ export default function AboutPage() {
                   </svg>
                 </div>
                 <h3 className="font-serif text-lg font-bold text-[#143725] mb-2">
-                  Proven Moisture Retention
+                  Softness That Lasts
                 </h3>
                 <p className="text-xs sm:text-[13px] text-[#556658] leading-relaxed">
-                  Natural hair snaps when it dries out. We design moisture-sealing formulas that keep your strands soft, pliable, and resilient between wash days.
+                  Natural hair breaks when it gets too dry. Our products lock in moisture so your strands stay soft and strong between wash days.
                 </p>
               </div>
 
@@ -138,10 +138,10 @@ export default function AboutPage() {
                   </svg>
                 </div>
                 <h3 className="font-serif text-lg font-bold text-[#143725] mb-2">
-                  Ethical African Heritage
+                  Proudly African Made
                 </h3>
                 <p className="text-xs sm:text-[13px] text-[#556658] leading-relaxed">
-                  We partner directly with women-led artisan cooperatives across Africa to source unrefined Shea, authentic Chébé, and cold-pressed Baobab sustainably.
+                  We work directly with trusted local farmers across Africa to get pure Shea butter, real Chebe, and fresh Baobab oil.
                 </p>
               </div>
             </div>
@@ -152,29 +152,29 @@ export default function AboutPage() {
         <section className="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#3e5241] mb-2">
-              Where Our Botanicals Come From
+              Where Our Ingredients Come From
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#143725]">
-              Harvested With Care Across Africa
+              Picked With Care Across Africa
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
             <div className="bg-white p-6 rounded-2xl border border-[#e6dfd1]">
               <span className="text-3xl mb-3 block">🌿</span>
-              <h4 className="font-serif text-base font-bold text-[#143725] mb-1">Authentic Chébé</h4>
+              <h4 className="font-serif text-base font-bold text-[#143725] mb-1">Pure Chebe</h4>
               <p className="text-xs text-[#6b7b6c] font-semibold mb-2">Chad</p>
               <p className="text-xs text-[#526154] leading-relaxed">
-                Renowned for centuries for its ability to lubricate hair shafts, eliminate mechanical breakage, and lock in moisture.
+                Loved for generations for keeping hair smooth, stopping breakage, and locking in moisture.
               </p>
             </div>
 
             <div className="bg-white p-6 rounded-2xl border border-[#e6dfd1]">
               <span className="text-3xl mb-3 block">🌰</span>
-              <h4 className="font-serif text-base font-bold text-[#143725] mb-1">Cold-Pressed Shea Butter</h4>
+              <h4 className="font-serif text-base font-bold text-[#143725] mb-1">Raw Shea Butter</h4>
               <p className="text-xs text-[#6b7b6c] font-semibold mb-2">West Africa</p>
               <p className="text-xs text-[#526154] leading-relaxed">
-                Hand-harvested by local women&apos;s cooperatives. Packed with fatty acids that form a protective shield against moisture loss.
+                Harvested by local women farmers. Full of natural nutrients that keep hair soft and protected from dryness.
               </p>
             </div>
 
@@ -183,7 +183,7 @@ export default function AboutPage() {
               <h4 className="font-serif text-base font-bold text-[#143725] mb-1">Pure Baobab Oil</h4>
               <p className="text-xs text-[#6b7b6c] font-semibold mb-2">Senegal &amp; Ghana</p>
               <p className="text-xs text-[#526154] leading-relaxed">
-                Known as the Tree of Life. Rich in omega 3, 6, and 9 to intensely condition dry scalp and restore curl elasticity.
+                Known as the Tree of Life. Rich in healthy oils that soothe dry scalp and keep curls bouncy.
               </p>
             </div>
           </div>

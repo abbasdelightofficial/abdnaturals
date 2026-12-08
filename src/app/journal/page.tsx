@@ -27,15 +27,15 @@ export default function JournalPage() {
 
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#3e5241] mb-3">
-              Mindful Care &amp; Science
+              Simple Hair Tips
             </div>
 
             <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-[#143725] tracking-tight mb-4">
-              The Hair Journal: Real Tips For Real Curls
+              The Hair Journal: Easy Tips for Natural Hair
             </h1>
 
             <p className="text-sm sm:text-base text-[#4a584c] max-w-xl mx-auto leading-relaxed">
-              No gatekeeping, no confusing chemical jargon. Just straightforward, practical hair guides created to help your natural coils thrive with confidence.
+              No confusing words or hard steps. Just simple, helpful hair guides to help your natural hair stay soft and grow well.
             </p>
           </div>
         </section>
@@ -45,9 +45,9 @@ export default function JournalPage() {
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
             {[
               { id: "all", label: "All Guides" },
-              { id: "moisture", label: "Moisture & Retention" },
-              { id: "scalp", label: "Scalp Wellness" },
-              { id: "regimen", label: "Regimen & Wash Day" },
+              { id: "moisture", label: "Soft & Moist Hair" },
+              { id: "scalp", label: "Healthy Scalp" },
+              { id: "regimen", label: "Wash Day Tips" },
             ].map((tab) => (
               <button
                 key={tab.id}

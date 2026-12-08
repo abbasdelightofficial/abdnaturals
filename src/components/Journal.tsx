@@ -21,13 +21,13 @@ export default function Journal() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
           <div>
             <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#3e5241] mb-2">
-              Mindful Care &amp; Science
+              Simple Hair Tips
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#143725] tracking-tight leading-tight mb-2">
               The Hair Journal
             </h2>
             <p className="text-sm sm:text-base text-[#4a584c] max-w-xl">
-              Practical guides and mindful rituals for your natural hair journey.
+              Easy guides and daily tips to help you care for your natural hair.
             </p>
           </div>
 
@@ -35,7 +35,7 @@ export default function Journal() {
             href="/journal"
             className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#143725] hover:text-[#0c2417] transition-colors group flex-shrink-0"
           >
-            <span>Explore All Articles</span>
+            <span>Read All Guides</span>
             <svg
               className="w-4 h-4 transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
               fill="none"

@@ -25,37 +25,37 @@ export default function TermsPage() {
             
             <section>
               <h2 className="font-serif text-lg sm:text-xl font-bold text-[#143725] mb-2.5">
-                1. Acceptance of Terms
+                1. Using Our Website
               </h2>
               <p>
-                By visiting our website, reading our Hair Journal, requesting consultations, or purchasing formulas from ABD Naturals (An ABD Group Venture), you agree to these fair and honest terms.
+                By visiting our website, reading our Hair Journal, or buying products from ABD Naturals, you agree to these simple and fair terms.
               </p>
             </section>
 
             <section>
               <h2 className="font-serif text-lg sm:text-xl font-bold text-[#143725] mb-2.5">
-                2. Botanical Cosmetic Notice
+                2. Natural Hair Care Note
               </h2>
               <p>
-                Our formulas are crafted with cold-pressed natural oils, organic butters, and African plant extracts. While formulated to be extraordinarily gentle and nourishing for natural hair, we always recommend patch-testing any new botanical product on a small section of skin before full application. Our content and routine advice are educational and do not replace personalized medical advice from a dermatologist.
+                Our products are made with pure natural oils, butters, and African plant extracts. Even though they are gentle, we always recommend testing a tiny amount on a small spot of skin first. Our hair tips are meant to help your daily routine and do not replace advice from a doctor.
               </p>
             </section>
 
             <section>
               <h2 className="font-serif text-lg sm:text-xl font-bold text-[#143725] mb-2.5">
-                3. Pricing &amp; Concierge Orders
+                3. Prices &amp; Orders
               </h2>
               <p>
-                All prices quoted via our WhatsApp concierge or catalog are provided in Nigerian Naira (NGN) or local currency. We reserve the right to correct any typographical or inventory errors before order confirmation.
+                All prices on our website and WhatsApp are listed in Nigerian Naira (NGN). If a price or stock count ever has a small mistake, we will let you know before confirming your order.
               </p>
             </section>
 
             <section>
               <h2 className="font-serif text-lg sm:text-xl font-bold text-[#143725] mb-2.5">
-                4. Intellectual Property
+                4. Our Brand Content
               </h2>
               <p>
-                All visual assets, trademarks, branding, copy, and Hair Journal educational articles are the proprietary property of ABD Naturals and ABD Group.
+                All photos, logos, product names, and Hair Journal guides on this site belong to ABD Naturals and ABD Group.
               </p>
             </section>
 

@@ -31,7 +31,7 @@ export default function Footer() {
 
           {/* Eyebrow */}
           <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#fed485] mb-3">
-            Personalized Routine Consultation
+            Free Hair Care Advice
           </div>
 
           {/* Headline */}
@@ -41,7 +41,7 @@ export default function Footer() {
 
           {/* Subtitle */}
           <p className="text-sm sm:text-base text-[#cbe0d2] leading-relaxed max-w-xl mx-auto font-normal mb-8">
-            Have questions about your hair type, moisture balance, or which products to start with? Let&apos;s help you find the right care for your crown.
+            Not sure which product to pick for your hair? Chat with us on WhatsApp and we will help you choose what works best for you.
           </p>
 
           {/* WhatsApp CTA Button */}
@@ -59,7 +59,7 @@ export default function Footer() {
 
           {/* Sub-cta trust note */}
           <p className="text-xs text-[#9bb8a3] mt-4 font-normal">
-            Typical reply within minutes • Personalized routine advice • Secure orders
+            Fast replies • Friendly hair advice • Easy orders
           </p>
 
         </div>
@@ -93,7 +93,7 @@ export default function Footer() {
               </p>
 
               <p className="text-xs text-[#8da894] leading-relaxed max-w-sm mb-6">
-                Empowering women to celebrate, nourish, and retain their natural hair through purposeful formulations and authentic care education.
+                Helping you love, care for, and grow healthy natural hair with pure plant products and easy hair tips.
               </p>
 
               {/* Social / Contact Icons */}
@@ -194,7 +194,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <Link href="/journal" className="hover:text-white transition-colors">
-                    Regimen Guide
+                    Wash Day Guide
                   </Link>
                 </li>
               </ul>
@@ -218,7 +218,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <a href={SITE_CONFIG.whatsappBaseUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
-                    1-on-1 Consultation
+                    Personal Hair Advice
                   </a>
                 </li>
                 <li>
@@ -271,14 +271,14 @@ export default function Footer() {
                 <svg className="w-3.5 h-3.5 text-[#fed485]" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3" />
                 </svg>
-                Pure Botanicals
+                Pure Ingredients
               </span>
 
               <span className="flex items-center gap-1.5">
                 <svg className="w-3.5 h-3.5 text-[#fed485]" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
-                Clean Formulations
+                Safe &amp; Gentle
               </span>
 
               <span className="flex items-center gap-1.5">

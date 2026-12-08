@@ -110,14 +110,14 @@ export default async function JournalArticlePage({
                     Recommended For This Guide
                   </div>
                   <h3 className="font-serif text-2xl font-bold text-[#143725]">
-                    Shop the Formulas
+                    Shop These Products
                   </h3>
                 </div>
                 <Link
                   href="/shop"
                   className="text-xs font-semibold text-[#163826] hover:underline"
                 >
-                  View All 5 →
+                  View All →
                 </Link>
               </div>
 

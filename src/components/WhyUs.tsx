@@ -19,24 +19,24 @@ export default function WhyUs() {
           
           {/* Eyebrow */}
           <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#3e5241] mb-3">
-            Uncompromising Standards
+            Our Promise
           </div>
 
           {/* Title */}
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#143725] tracking-tight mb-4">
-            Why ABD Naturals?
+            Why Choose ABD Naturals?
           </h2>
 
           {/* Description */}
           <p className="text-sm sm:text-base text-[#4a584c] leading-relaxed max-w-2xl mx-auto font-normal">
-            Built on an honest understanding of textured hair biology—cultivating healthy scalp environments, long-lasting moisture, and true breakage prevention.
+            Made for natural hair to keep your scalp clean, your curls soft for days, and your strands strong against breaking.
           </p>
         </div>
 
         {/* 4 Feature Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
           
-          {/* Card 1: Thoughtful Formulations */}
+          {/* Card 1 */}
           <div className="bg-white rounded-2xl p-6 sm:p-7 border border-[#e6dfd1] shadow-2xs hover:shadow-md hover:border-[#d4caba] transition-all flex flex-col justify-start">
             <div className="w-10 h-10 rounded-xl bg-[#dce9dc] flex items-center justify-center text-[#1c402e] mb-5">
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
@@ -44,14 +44,14 @@ export default function WhyUs() {
               </svg>
             </div>
             <h3 className="font-serif text-lg sm:text-[19px] font-bold text-[#143725] mb-2.5 leading-snug">
-              Thoughtful Formulations
+              Clean Ingredients
             </h3>
             <p className="text-xs sm:text-[13px] text-[#526154] leading-relaxed">
-              Pure botanical extracts, ethical plant oils, and clean ingredients balanced without harsh sulfates, drying alcohols, silicones, or synthetic parabens.
+              Pure plant oils and natural butters made without harsh sulfates, drying alcohols, silicones, or parabens.
             </p>
           </div>
 
-          {/* Card 2: Healthy Routine Support */}
+          {/* Card 2 */}
           <div className="bg-white rounded-2xl p-6 sm:p-7 border border-[#e6dfd1] shadow-2xs hover:shadow-md hover:border-[#d4caba] transition-all flex flex-col justify-start">
             <div className="w-10 h-10 rounded-xl bg-[#dce9dc] flex items-center justify-center text-[#1c402e] mb-5">
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
@@ -59,14 +59,14 @@ export default function WhyUs() {
               </svg>
             </div>
             <h3 className="font-serif text-lg sm:text-[19px] font-bold text-[#143725] mb-2.5 leading-snug">
-              Healthy Routine Support
+              Simple Hair Routine
             </h3>
             <p className="text-xs sm:text-[13px] text-[#526154] leading-relaxed">
-              Simple, repeatable 4-step regimens that make wash days enjoyable and protect fragile ends against premature shedding and mechanical breakage.
+              Easy steps that make wash days faster and help stop dry ends from shedding or snapping.
             </p>
           </div>
 
-          {/* Card 3: Natural Hair Education */}
+          {/* Card 3 */}
           <div className="bg-white rounded-2xl p-6 sm:p-7 border border-[#e6dfd1] shadow-2xs hover:shadow-md hover:border-[#d4caba] transition-all flex flex-col justify-start">
             <div className="w-10 h-10 rounded-xl bg-[#dce9dc] flex items-center justify-center text-[#1c402e] mb-5">
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
@@ -74,14 +74,14 @@ export default function WhyUs() {
               </svg>
             </div>
             <h3 className="font-serif text-lg sm:text-[19px] font-bold text-[#143725] mb-2.5 leading-snug">
-              Natural Hair Education
+              Helpful Hair Tips
             </h3>
             <p className="text-xs sm:text-[13px] text-[#526154] leading-relaxed">
-              Free downloadable guides, 1-on-1 consultations, and clear hair science to empower you with an intimate understanding of your porosity and pattern.
+              Free hair guides and friendly WhatsApp chats to help you understand what your hair truly needs.
             </p>
           </div>
 
-          {/* Card 4: Designed With Purpose */}
+          {/* Card 4 */}
           <div className="bg-white rounded-2xl p-6 sm:p-7 border border-[#e6dfd1] shadow-2xs hover:shadow-md hover:border-[#d4caba] transition-all flex flex-col justify-start">
             <div className="w-10 h-10 rounded-xl bg-[#dce9dc] flex items-center justify-center text-[#1c402e] mb-5">
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
@@ -89,10 +89,10 @@ export default function WhyUs() {
               </svg>
             </div>
             <h3 className="font-serif text-lg sm:text-[19px] font-bold text-[#143725] mb-2.5 leading-snug">
-              Designed With Purpose
+              Made With Care
             </h3>
             <p className="text-xs sm:text-[13px] text-[#526154] leading-relaxed">
-              Created intentionally to help women retain length, nurture tensile elasticity, and wear their crowns with effortless joy and dignity.
+              Created to help your hair grow longer, stay stretchy and soft, and make you feel proud of your natural look.
             </p>
           </div>
 
@@ -105,7 +105,7 @@ export default function WhyUs() {
             <svg className="w-4 h-4 text-[#1c402e] flex-shrink-0" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
             </svg>
-            <span>Zero Harsh Chemicals</span>
+            <span>No Harsh Chemicals</span>
           </div>
 
           <div className="flex items-center gap-2">
@@ -119,14 +119,14 @@ export default function WhyUs() {
             <svg className="w-4 h-4 text-[#1c402e] flex-shrink-0" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5m14 0-4.091-4.091a2.25 2.25 0 01-.659-1.591V3.104M9.75 3.104a3.75 3.75 0 014.5 0m-4.5 0h4.5M5 14.5c-.83 0-1.5.67-1.5 1.5v3c0 .83.67 1.5 1.5 1.5h14c.83 0 1.5-.67 1.5-1.5v-3c0-.83-.67-1.5-1.5-1.5H5z" />
             </svg>
-            <span>Micro-Batch Blended</span>
+            <span>Freshly Made</span>
           </div>
 
           <div className="flex items-center gap-2">
             <svg className="w-4 h-4 text-[#1c402e] flex-shrink-0" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
             </svg>
-            <span>Honest Ingredient Integrity</span>
+            <span>Honest Ingredients</span>
           </div>
 
         </div>

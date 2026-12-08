@@ -41,20 +41,20 @@ export default function Hero() {
       <div className="relative z-10 max-w-4xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-52 sm:pt-60 pb-10 sm:pb-14 lg:pb-16 text-center flex flex-col items-center">
         {/* Subtle Gold Eyebrow */}
         <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.34em] text-[#e4c475] mb-4 drop-shadow-xs">
-          Botanical Hair Care &amp; Education
+          Natural Hair Care &amp; Tips
         </p>
 
         {/* Main Editorial Headline */}
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-[64px] font-medium tracking-tight text-[#FAF7F0] leading-[1.08] mb-4 drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
-          Your Crown Deserves{" "}
+          Your Hair Deserves{" "}
           <span className="italic font-normal text-[#f5e6c4]">
-            Thoughtful Care.
+            Gentle Care.
           </span>
         </h1>
 
         {/* Refined Single-Sentence Lead */}
         <p className="text-sm sm:text-base text-[#e6ece7]/90 max-w-xl mx-auto leading-relaxed font-normal mb-8 drop-shadow-xs">
-          Artisanal African botanicals crafted to nourish your scalp, seal lasting moisture, and celebrate your natural hair journey.
+          Pure African plant oils and butters made to keep your scalp healthy, lock in softness, and help your natural hair grow strong.
         </p>
 
         {/* Architectural Luxury CTAs */}
@@ -63,28 +63,28 @@ export default function Hero() {
             href="/shop"
             className="w-full sm:w-auto inline-flex items-center justify-center bg-[#FAF7F0] hover:bg-white text-[#102b1d] text-[11px] sm:text-xs font-semibold uppercase tracking-[0.22em] px-9 py-4 border border-[#FAF7F0] shadow-[0_14px_34px_-10px_rgba(0,0,0,0.45)] transition-all duration-300 hover:-translate-y-0.5"
           >
-            Explore Our Products
+            Shop Our Products
           </Link>
 
           <Link
             href="/about"
             className="w-full sm:w-auto inline-flex items-center justify-center bg-transparent hover:bg-[#FAF7F0]/12 text-[#FAF7F0] text-[11px] sm:text-xs font-semibold uppercase tracking-[0.22em] px-8 py-4 border border-[#FAF7F0]/60 backdrop-blur-xs transition-all duration-300 hover:border-[#FAF7F0]"
           >
-            Discover Our Story
+            Read Our Story
           </Link>
         </div>
 
         {/* Quiet Botanical Purity Signature */}
         <div className="mt-10 sm:mt-12 pt-5 border-t border-[#FAF7F0]/15 w-full max-w-2xl flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-[#dce5de]/80">
-          <span>100% Botanical Extracts</span>
+          <span>100% Natural Plants</span>
           <span className="hidden sm:inline text-[#e4c475]/60" aria-hidden="true">
             •
           </span>
-          <span>Zero Harmful Sulfates</span>
+          <span>No Harsh Chemicals</span>
           <span className="hidden sm:inline text-[#e4c475]/60" aria-hidden="true">
             •
           </span>
-          <span>Moisture Retention Focus</span>
+          <span>Lasting Softness</span>
         </div>
       </div>
     </section>

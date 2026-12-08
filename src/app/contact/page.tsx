@@ -39,7 +39,7 @@ My Question/Note: ${formData.message}`;
 
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#3e5241] mb-3">
-              We&apos;re Here For Your Crown
+              We Are Here to Help
             </div>
 
             <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-[#143725] tracking-tight mb-4">
@@ -47,7 +47,7 @@ My Question/Note: ${formData.message}`;
             </h1>
 
             <p className="text-sm sm:text-base text-[#4a584c] max-w-xl mx-auto leading-relaxed">
-              Have a question about which product fits your curl porosity, want tips for your wash day, or looking to stock our formulations in your salon? We&apos;re always happy to connect.
+              Have a question about which product to pick, need wash day tips, or want to sell ABD Naturals in your salon? We are always happy to hear from you.
             </p>
           </div>
         </section>
@@ -64,9 +64,9 @@ My Question/Note: ${formData.message}`;
                     <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
                   </svg>
                 </div>
-                <h3 className="font-serif text-lg font-bold text-[#143725] mb-1">WhatsApp Direct</h3>
+                <h3 className="font-serif text-lg font-bold text-[#143725] mb-1">WhatsApp Chat</h3>
                 <p className="text-xs text-[#556658] leading-relaxed mb-4">
-                  Fastest response. Chat directly with our routine team for recommendations and order fulfillment.
+                  Fastest way to reach us. Chat directly with our team for hair advice and quick orders.
                 </p>
               </div>
               <a
@@ -87,9 +87,9 @@ My Question/Note: ${formData.message}`;
                     <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
                   </svg>
                 </div>
-                <h3 className="font-serif text-lg font-bold text-[#143725] mb-1">Email Care Team</h3>
+                <h3 className="font-serif text-lg font-bold text-[#143725] mb-1">Email Us</h3>
                 <p className="text-xs text-[#556658] leading-relaxed mb-4">
-                  For formal inquiries, order tracking assistance, or detailed hair stories.
+                  For order help, questions, or sharing your hair story with us.
                 </p>
               </div>
               <a
@@ -108,9 +108,9 @@ My Question/Note: ${formData.message}`;
                     <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.25A2.25 2.25 0 010 18.75V8.25A2.25 2.25 0 012.25 6h19.5A2.25 2.25 0 0124 8.25v10.5A2.25 2.25 0 0121.75 21h-8.25z" />
                   </svg>
                 </div>
-                <h3 className="font-serif text-lg font-bold text-[#143725] mb-1">Retail &amp; Salons</h3>
+                <h3 className="font-serif text-lg font-bold text-[#143725] mb-1">Shops &amp; Salons</h3>
                 <p className="text-xs text-[#556658] leading-relaxed mb-4">
-                  Interested in stocking ABD Naturals in your beauty salon, boutique, or apothecary?
+                  Want to sell ABD Naturals products in your salon or beauty store? Send us an email.
                 </p>
               </div>
               <a
@@ -129,13 +129,13 @@ My Question/Note: ${formData.message}`;
           <div className="bg-white rounded-3xl p-6 sm:p-10 border border-[#e6dfd1] shadow-xs">
             <div className="text-center mb-8">
               <span className="text-xs font-bold uppercase tracking-wider text-[#3e5241] block mb-1">
-                One-Click WhatsApp Consultation
+                Quick WhatsApp Help
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#143725]">
                 Tell Us About Your Hair
               </h2>
               <p className="text-xs sm:text-sm text-[#556658] mt-1">
-                Fill this out and click submit—it will open WhatsApp with your customized note ready to send!
+                Fill this out and click send. It will open WhatsApp with your message ready!
               </p>
             </div>
 
@@ -213,7 +213,7 @@ My Question/Note: ${formData.message}`;
                   rows={4}
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  placeholder="Tell us what you are currently using, your porosity if known, or what you'd like to improve..."
+                  placeholder="Tell us what you currently use or what you want to fix about your hair..."
                   className="w-full text-xs sm:text-sm px-4 py-3 rounded-xl border border-[#ded7c8] bg-[#FAF7F0] focus:outline-none focus:border-[#143725]"
                 />
               </div>
@@ -225,7 +225,7 @@ My Question/Note: ${formData.message}`;
                 <svg className="w-4 h-4 fill-current text-[#25D366]" viewBox="0 0 24 24">
                   <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
                 </svg>
-                <span>Send via WhatsApp Concierge</span>
+                <span>Send on WhatsApp</span>
               </button>
 
               {submitted && (

@@ -14,26 +14,26 @@ const testimonials: Testimonial[] = [
   {
     id: "amina",
     quote:
-      "“[Verified Customer Review] Finding products that keep my 4C hair moisturized throughout the week without feeling heavy was so hard until the Hair Butter and Leave-In combination. My wash day is now a ritual I love.”",
+      "“Finding products that keep my 4C hair soft all week without feeling heavy used to be so hard until I tried the Hair Butter and Leave In Conditioner. Now I actually enjoy wash day.”",
     name: "Amina T.",
     location: "Lagos, Nigeria",
-    hairType: "4C DENSE CURLS",
+    hairType: "4C CURLS",
   },
   {
     id: "folashade",
     quote:
-      "“[Verified Customer Review] The scalp serum calmed my dryness within two weeks, and the WhatsApp team took the time to answer all my routine questions with patience and genuine care.”",
+      "“The hair serum stopped my dry scalp in just two weeks, and the WhatsApp team took time to answer all my questions with so much patience and care.”",
     name: "Folashade M.",
     location: "Abuja, Nigeria",
-    hairType: "4B COILY TEXTURE",
+    hairType: "4B COILS",
   },
   {
     id: "nneka",
     quote:
-      "“[Verified Customer Review] I was so close to doing the big chop again out of frustration, but the Hair Journal tips and gentle conditioner changed everything. My ends are retaining length effortlessly.”",
+      "“I almost cut my hair out of frustration, but the Hair Journal tips and gentle conditioner changed everything. My ends stay soft and my hair is growing longer.”",
     name: "Dr. Nneka E.",
     location: "London / Accra",
-    hairType: "TYPE 4 COMBINATION",
+    hairType: "TYPE 4 HAIR",
   },
 ];
 
@@ -52,13 +52,13 @@ export default function Testimonials() {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-12">
           <div className="text-xs font-bold uppercase tracking-[0.2em] text-[#3e5241] mb-2">
-            Voices From The Crown Community
+            Customer Reviews
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#143725] tracking-tight leading-tight mb-3">
-            Crown Stories & Community Reflections
+            Real Stories From Happy Customers
           </h2>
           <p className="text-sm sm:text-base text-[#4a584c] max-w-lg mx-auto">
-            Experiences from women embracing their natural journey with ABD Naturals.
+            Hear from people caring for their natural hair with ABD Naturals.
           </p>
         </div>
 
@@ -110,7 +110,7 @@ export default function Testimonials() {
 
         {/* Bottom Note */}
         <div className="text-center text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.16em] text-[#6b7b6c] mt-10">
-          Genuine Community Reflections • Real Customer Feedback Updated Regularly
+          Real Customer Feedback • Updated Regularly
         </div>
 
       </div>

@@ -34,21 +34,21 @@ export default function Products() {
                   d="M20.25 7.5l-.625 10.632a2.25 2.25 0 01-2.247 2.118H6.622a2.25 2.25 0 01-2.247-2.118L3.75 7.5M10 11.25h4M3.375 7.5h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"
                 />
               </svg>
-              <span>Botanical Apothecary</span>
+              <span>Our Products</span>
             </div>
 
             {/* Main Headline */}
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#143725] tracking-tight leading-[1.18] mb-4">
-              Thoughtfully Formulated for Every Step of Your Routine
+              Made for Every Step of Your Hair Care
             </h2>
 
             {/* Subtitle Description */}
             <p className="text-sm sm:text-base text-[#4a584c] leading-relaxed max-w-xl">
-              Each formula is balanced with ethical cold-pressed plant oils and botanical butters to seal moisture and nourish your scalp.
+              Each product is made with pure plant oils and natural butters to keep your hair soft and your scalp healthy.
             </p>
           </div>
 
-          {/* Concierge Ordering Info Box */}
+          {/* Easy WhatsApp Ordering Info Box */}
           <div className="bg-[#ede8dc]/80 backdrop-blur-xs border border-[#ded7c8] rounded-xl p-4 sm:p-5 max-w-xs flex-shrink-0 shadow-2xs">
             <div className="flex items-center gap-2 text-[#143725] text-xs sm:text-sm font-semibold mb-1">
               <svg
@@ -64,16 +64,16 @@ export default function Products() {
                   d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v5.018z"
                 />
               </svg>
-              <span>Concierge Ordering</span>
+              <span>Easy WhatsApp Orders</span>
             </div>
             <p className="text-[11px] sm:text-xs text-[#526154] leading-relaxed mb-2.5">
-              All orders are fulfilled directly with personalized care guidance via WhatsApp.
+              Order directly on WhatsApp and get friendly advice for your hair type.
             </p>
             <Link
               href="/shop"
               className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#143725] hover:underline"
             >
-              <span>Browse Full Catalogue</span>
+              <span>See All Products</span>
               <span aria-hidden="true">→</span>
             </Link>
           </div>

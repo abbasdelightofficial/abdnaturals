@@ -24,7 +24,7 @@ export default function Philosophy() {
             <div className="relative w-full aspect-[4/3] rounded-[1.75rem] sm:rounded-[2rem] overflow-hidden shadow-lg border border-[#e8e2d4]">
               <Image
                 src="/images/philosophy-apothecary.png"
-                alt="Artisanal African botanical oils and apothecary dropper bottles"
+                alt="Natural African plant oils and hair care bottles"
                 fill
                 className="object-cover object-center hover:scale-105 transition-transform duration-700"
               />
@@ -33,10 +33,10 @@ export default function Philosophy() {
             {/* Floating Overlapping "Authentic" Badge */}
             <div className="absolute -bottom-6 -right-2 sm:-bottom-8 sm:-right-4 lg:-right-6 bg-[#163826] text-white p-5 sm:p-6 rounded-2xl shadow-xl max-w-[250px] sm:max-w-[280px] z-10 border border-[#234b35]">
               <h4 className="font-serif italic font-normal text-xl sm:text-2xl text-[#f3f7f4] mb-1.5 leading-snug">
-                Authentic
+                Pure &amp; Real
               </h4>
               <p className="text-xs text-[#c1d9c7] leading-relaxed font-normal">
-                Ethically sourced directly from artisan cooperative growers across Africa.
+                Made with real plant oils and butters sourced from trusted farmers across Africa.
               </p>
             </div>
           </div>
@@ -59,23 +59,23 @@ export default function Philosophy() {
                   d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3" 
                 />
               </svg>
-              <span>Our Founding Philosophy</span>
+              <span>What We Believe</span>
             </div>
 
             {/* Main Headline */}
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#143725] tracking-tight leading-[1.18] mb-5">
-              More Than Hair Care. A Commitment to Healthy Hair.
+              More Than Hair Care. A Promise to Your Hair.
             </h2>
 
             {/* Narrative Body */}
             <p className="text-base sm:text-lg text-[#4a584c] leading-relaxed font-normal mb-8 max-w-2xl">
-              At ABD Naturals, we believe every crown of natural hair is inherently resilient and beautiful. Too often, women feel pressured to cut, relax, or abandon their hair simply because managing it feels overwhelming without the right moisture systems. We craft clean, potent botanical formulations and provide practical routine education so you never have to compromise your crown.
+              At ABD Naturals, we believe natural hair is already strong and beautiful. Too many people feel forced to cut or relax their hair just because caring for it feels too hard. We make clean natural products and share simple hair tips so you can enjoy your hair with ease.
             </p>
 
             {/* 3 Philosophy Pillar Cards */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 w-full">
               
-              {/* Card 1: Heritage Wisdom */}
+              {/* Card 1 */}
               <div className="bg-white/95 backdrop-blur-xs rounded-2xl p-5 border border-[#e6e0d3] shadow-2xs hover:shadow-md hover:border-[#cfc6b5] transition-all flex flex-col justify-between">
                 <div>
                   <div className="w-8 h-8 rounded-lg bg-[#eaf3ec] flex items-center justify-center text-[#173a28] mb-3">
@@ -84,15 +84,15 @@ export default function Philosophy() {
                     </svg>
                   </div>
                   <h3 className="font-serif text-base font-bold text-[#143725] mb-1.5 leading-snug">
-                    Heritage Wisdom
+                    Natural African Roots
                   </h3>
                   <p className="text-xs text-[#526154] leading-relaxed">
-                    Time-tested African botanical traditions, carefully crafted to strengthen and nourish your natural curls.
+                    Trusted African plant ingredients made to keep your curls strong, soft, and healthy.
                   </p>
                 </div>
               </div>
 
-              {/* Card 2: Scientific Moisture Lock */}
+              {/* Card 2 */}
               <div className="bg-white/95 backdrop-blur-xs rounded-2xl p-5 border border-[#e6e0d3] shadow-2xs hover:shadow-md hover:border-[#cfc6b5] transition-all flex flex-col justify-between">
                 <div>
                   <div className="w-8 h-8 rounded-lg bg-[#eaf3ec] flex items-center justify-center text-[#173a28] mb-3">
@@ -101,15 +101,15 @@ export default function Philosophy() {
                     </svg>
                   </div>
                   <h3 className="font-serif text-base font-bold text-[#143725] mb-1.5 leading-snug">
-                    Deep Moisture Lock
+                    Lasting Softness
                   </h3>
                   <p className="text-xs text-[#526154] leading-relaxed">
-                    Restores and seals in lasting hydration, keeping your coils soft, bouncy, and protected from breakage.
+                    Locks in water and softness for days so your hair feels light, bouncy, and stops breaking.
                   </p>
                 </div>
               </div>
 
-              {/* Card 3: Routine Empowerment */}
+              {/* Card 3 */}
               <div className="bg-white/95 backdrop-blur-xs rounded-2xl p-5 border border-[#e6e0d3] shadow-2xs hover:shadow-md hover:border-[#cfc6b5] transition-all flex flex-col justify-between">
                 <div>
                   <div className="w-8 h-8 rounded-lg bg-[#eaf3ec] flex items-center justify-center text-[#173a28] mb-3">
@@ -118,10 +118,10 @@ export default function Philosophy() {
                     </svg>
                   </div>
                   <h3 className="font-serif text-base font-bold text-[#143725] mb-1.5 leading-snug">
-                    Routine Empowerment
+                    Easy Wash Days
                   </h3>
                   <p className="text-xs text-[#526154] leading-relaxed">
-                    Turns overwhelming wash days into simple, calming rituals that help your hair thrive with ease.
+                    Turns stressful wash days into simple, calm steps that help your hair grow well.
                   </p>
                 </div>
               </div>
@@ -134,7 +134,7 @@ export default function Philosophy() {
                 href="/about"
                 className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#163826] hover:text-[#0c2418] transition-colors group"
               >
-                <span>Get to Know Our Journey</span>
+                <span>Read Our Story</span>
                 <svg
                   className="w-4 h-4 transform group-hover:translate-x-1 transition-transform"
                   fill="none"

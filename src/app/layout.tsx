@@ -3,8 +3,8 @@ import PendantNavbar from "@/components/PendantNavbar";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ABD Naturals | African Botanical Apothecary",
-  description: "Thoughtfully developed botanical hair care designed to support your natural hair journey through artisanal efficacy.",
+  title: "ABD Naturals | Natural Hair Care",
+  description: "Simple, natural hair care made to keep your curls soft, healthy, and strong every day.",
 };
 
 export default function RootLayout({
