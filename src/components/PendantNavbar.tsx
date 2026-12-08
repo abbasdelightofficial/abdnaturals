@@ -196,7 +196,13 @@ export default function PendantNavbar() {
     <header
       ref={headerRef}
       className={`pendant-header pointer-events-none ${
-        isHome ? "fixed inset-x-0 top-0" : "sticky top-0"
+        isWide
+          ? isHome
+            ? "absolute inset-x-0 top-0"
+            : "relative"
+          : isHome
+            ? "fixed inset-x-0 top-0"
+            : "sticky top-0"
       } z-50 w-full bg-transparent ${
         isWide ? "is-wide" : ""
       } ${isMeasuring ? "is-measuring" : ""}`}
