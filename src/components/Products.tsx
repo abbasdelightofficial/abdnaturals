@@ -130,7 +130,7 @@ export default function Products() {
                   <div className="flex items-center justify-between text-[10px] font-bold tracking-wider uppercase text-[#5a6b5c] mb-2.5">
                     <span>PRICING</span>
                     <span className="text-[#143725] font-semibold">
-                      [{product.pricing}]
+                      {product.pricing}
                     </span>
                   </div>
 

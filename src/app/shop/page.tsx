@@ -56,11 +56,12 @@ export default function ShopPage() {
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
             {[
-              { id: "all", label: "All Products (5)" },
-              { id: "sealants", label: "Butters & Sealants" },
+              { id: "all", label: `All Products (${PRODUCTS.length})` },
+              { id: "sealants", label: "Butters & Hair Food" },
               { id: "conditioners", label: "Leave-Ins & Conditioners" },
-              { id: "cleansers", label: "Clarifying Shampoo" },
+              { id: "cleansers", label: "Shampoos" },
               { id: "serums", label: "Scalp Serums" },
+              { id: "styling", label: "Styling & Hold" },
             ].map((tab) => (
               <button
                 key={tab.id}
@@ -100,7 +101,9 @@ export default function ShopPage() {
                         {product.size}
                       </span>
                       <span className="absolute top-3 right-3 z-10 bg-[#163826]/90 backdrop-blur-xs text-[10px] font-bold text-[#fed485] tracking-wider uppercase px-2.5 py-1 rounded shadow-xs">
-                        Step {product.routineStep}
+                        {product.routineStep <= 5
+                          ? `Step ${product.routineStep}`
+                          : "Specialty"}
                       </span>
                       <Image
                         src={product.image}
@@ -179,7 +182,7 @@ export default function ShopPage() {
                         Pricing
                       </span>
                       <span className="text-[#143725] font-semibold">
-                        [{product.pricing}]
+                        {product.pricing}
                       </span>
                     </div>
 
