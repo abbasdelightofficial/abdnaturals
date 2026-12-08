@@ -54,7 +54,7 @@ export default function Hero() {
 
         {/* Refined Single-Sentence Lead */}
         <p className="text-sm sm:text-base text-[#e6ece7]/90 max-w-xl mx-auto leading-relaxed font-normal mb-8 drop-shadow-xs">
-          Pure African plant oils and butters made to keep your scalp healthy, lock in softness, and help your natural hair grow strong.
+          Gentle natural hair care made to keep your scalp healthy, lock in softness, and help your curls grow strong.
         </p>
 
         {/* Architectural Luxury CTAs */}
@@ -74,13 +74,13 @@ export default function Hero() {
           </Link>
         </div>
 
-        {/* Quiet Botanical Purity Signature */}
+        {/* Quiet Purity Signature */}
         <div className="mt-10 sm:mt-12 pt-5 border-t border-[#FAF7F0]/15 w-full max-w-2xl flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-[#dce5de]/80">
-          <span>100% Natural Plants</span>
+          <span>Gentle Hair Care</span>
           <span className="hidden sm:inline text-[#e4c475]/60" aria-hidden="true">
             •
           </span>
-          <span>No Harsh Chemicals</span>
+          <span>Made for Natural Curls</span>
           <span className="hidden sm:inline text-[#e4c475]/60" aria-hidden="true">
             •
           </span>

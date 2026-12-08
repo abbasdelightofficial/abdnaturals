@@ -19,24 +19,55 @@ export default function Philosophy() {
         {/* Top Split Layout: Image on Left, Editorial on Right */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
           
-          {/* Left Column: Apothecary Bottles Image with Floating Authentic Badge */}
+          {/* Left Column: Official ABD Naturals Product Collection */}
           <div className="lg:col-span-5 relative">
-            <div className="relative w-full aspect-[4/3] rounded-[1.75rem] sm:rounded-[2rem] overflow-hidden shadow-lg border border-[#e8e2d4]">
-              <Image
-                src="/images/philosophy-apothecary.png"
-                alt="Natural African plant oils and hair care bottles"
-                fill
-                className="object-cover object-center hover:scale-105 transition-transform duration-700"
-              />
-            </div>
+            <Link
+              href="/shop"
+              aria-label="Explore ABD Naturals product collection"
+              className="block w-full rounded-[1.75rem] sm:rounded-[2rem] overflow-hidden shadow-lg border border-[#e8e2d4] bg-[#f4eee2] p-2.5 sm:p-3 group"
+            >
+              <div className="grid grid-cols-2 gap-2.5 sm:gap-3">
+                {[
+                  {
+                    src: "/images/products/hair-butter.png",
+                    alt: "ABD Naturals Hair Butter",
+                  },
+                  {
+                    src: "/images/products/shampoo.png",
+                    alt: "ABD Naturals Botanical Shampoo",
+                  },
+                  {
+                    src: "/images/products/leave-in.png",
+                    alt: "ABD Naturals Leave In Conditioner",
+                  },
+                  {
+                    src: "/images/products/hair-serum.png",
+                    alt: "ABD Naturals Botanical Hair Serum",
+                  },
+                ].map((item) => (
+                  <div
+                    key={item.src}
+                    className="relative aspect-square rounded-2xl overflow-hidden bg-[#faf6ee] border border-[#ebe3d3]"
+                  >
+                    <Image
+                      src={item.src}
+                      alt={item.alt}
+                      fill
+                      sizes="(max-width: 1024px) 45vw, 22vw"
+                      className="object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                    />
+                  </div>
+                ))}
+              </div>
+            </Link>
 
-            {/* Floating Overlapping "Authentic" Badge */}
+            {/* Floating Overlapping Badge */}
             <div className="absolute -bottom-6 -right-2 sm:-bottom-8 sm:-right-4 lg:-right-6 bg-[#163826] text-white p-5 sm:p-6 rounded-2xl shadow-xl max-w-[250px] sm:max-w-[280px] z-10 border border-[#234b35]">
               <h4 className="font-serif italic font-normal text-xl sm:text-2xl text-[#f3f7f4] mb-1.5 leading-snug">
-                Pure &amp; Real
+                Made With Care
               </h4>
               <p className="text-xs text-[#c1d9c7] leading-relaxed font-normal">
-                Made with real plant oils and butters sourced from trusted farmers across Africa.
+                Gentle everyday hair care created for soft, healthy natural curls.
               </p>
             </div>
           </div>
@@ -84,10 +115,10 @@ export default function Philosophy() {
                     </svg>
                   </div>
                   <h3 className="font-serif text-base font-bold text-[#143725] mb-1.5 leading-snug">
-                    Natural African Roots
+                    Gentle &amp; Safe
                   </h3>
                   <p className="text-xs text-[#526154] leading-relaxed">
-                    Trusted African plant ingredients made to keep your curls strong, soft, and healthy.
+                    Thoughtfully made to keep your curls strong, soft, and healthy every day.
                   </p>
                 </div>
               </div>

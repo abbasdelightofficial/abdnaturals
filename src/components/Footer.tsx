@@ -93,7 +93,7 @@ export default function Footer() {
               </p>
 
               <p className="text-xs text-[#8da894] leading-relaxed max-w-sm mb-6">
-                Helping you love, care for, and grow healthy natural hair with pure plant products and easy hair tips.
+                Helping you love, care for, and grow healthy natural hair with gentle hair care products and easy hair tips.
               </p>
 
               {/* Social / Contact Icons */}
@@ -237,7 +237,7 @@ export default function Footer() {
               <ul className="space-y-2.5 text-xs">
                 <li>
                   <Link href="/about" className="hover:text-white transition-colors">
-                    Botanical Sourcing
+                    About Us
                   </Link>
                 </li>
                 <li>
@@ -271,7 +271,7 @@ export default function Footer() {
                 <svg className="w-3.5 h-3.5 text-[#fed485]" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3" />
                 </svg>
-                Pure Ingredients
+                Made for Natural Hair
               </span>
 
               <span className="flex items-center gap-1.5">

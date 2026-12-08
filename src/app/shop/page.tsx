@@ -39,7 +39,7 @@ export default function ShopPage() {
             </h1>
 
             <p className="text-sm sm:text-base text-[#4a584c] max-w-2xl mx-auto leading-relaxed">
-              Made to take the stress out of natural hair care. No harsh chemicals, just real plant oils and butters that keep your hair soft and healthy.
+              Made to take the stress out of natural hair care. Gentle everyday products that keep your hair soft, clean, and healthy.
             </p>
 
             {/* Easy Ordering Banner */}
@@ -130,26 +130,9 @@ export default function ShopPage() {
                     </p>
 
                     {/* Product Details Specs */}
-                    <div className="bg-[#FAF7F0] rounded-xl p-3.5 mb-4 border border-[#ede7d8] space-y-2 text-xs">
-                      <div>
-                        <span className="font-semibold text-[#143725]">Best For: </span>
-                        <span className="text-[#556658]">{product.bestFor}</span>
-                      </div>
-                      <div>
-                        <span className="font-semibold text-[#143725] block mb-1.5">
-                          Key Ingredients:
-                        </span>
-                        <div className="flex flex-wrap gap-1.5">
-                          {product.keyIngredients.map((ing) => (
-                            <span
-                              key={ing}
-                              className="inline-block bg-white border border-[#e3dccb] text-[#284834] text-[10px] font-semibold px-2 py-0.5 rounded-full"
-                            >
-                              {ing}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
+                    <div className="bg-[#FAF7F0] rounded-xl p-3.5 mb-4 border border-[#ede7d8] text-xs">
+                      <span className="font-semibold text-[#143725]">Best For: </span>
+                      <span className="text-[#556658]">{product.bestFor}</span>
                     </div>
 
                     {/* Expandable How to Use */}

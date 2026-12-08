@@ -35,7 +35,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
       },
       {
         heading: "How Long Softness Lasts",
-        body: "When you seal water with natural plant butter instead of heavy grease, your hair stays soft, light, and easy to touch for 4 to 7 days without buildup.",
+        body: "When you seal water with light hair butter instead of heavy grease, your hair stays soft, light, and easy to touch for 4 to 7 days without buildup.",
       },
     ],
     takeaways: [
@@ -57,11 +57,11 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     sections: [
       {
         heading: "1. Wash Gently Without Drying Out",
-        body: "Sweat, dust, and heavy creams can block your scalp. A gentle wash like our Botanical Shampoo clears away dirt with tea tree and rosemary while leaving your scalp calm and fresh.",
+        body: "Sweat, dust, and heavy creams can block your scalp. A gentle wash like our Botanical Shampoo clears away dirt while leaving your scalp calm and fresh.",
       },
       {
         heading: "2. Use Light Oil Instead of Heavy Grease",
-        body: "Heavy grease sits on your scalp and traps dirt and flakes. Instead, apply a few drops of light Botanical Hair Serum made with rosemary, lavender, hibiscus, and aloe vera.",
+        body: "Heavy grease sits on your scalp and traps dirt and flakes. Instead, apply a few drops of light Botanical Hair Serum along your parts.",
       },
       {
         heading: "3. Massage Your Scalp for 3 Minutes",
@@ -169,7 +169,7 @@ export const JOURNAL_ARTICLES: JournalArticle[] = [
     title: "The 45 Minute Wash Day: Easy and Stress Free",
     summary:
       "Wash day does not have to take all afternoon. Learn how washing in sections makes caring for your hair quick and calm.",
-    image: "/images/philosophy-apothecary.png",
+    image: "/images/products/shampoo.png",
     sections: [
       {
         heading: "Wash in Sections to Save Time",

@@ -44,7 +44,7 @@ export default function Products() {
 
             {/* Subtitle Description */}
             <p className="text-sm sm:text-base text-[#4a584c] leading-relaxed max-w-xl">
-              Each product is made with pure plant oils and natural butters to keep your hair soft and your scalp healthy.
+              Each product is made to keep your hair soft, moisturized, and your scalp healthy.
             </p>
           </div>
 

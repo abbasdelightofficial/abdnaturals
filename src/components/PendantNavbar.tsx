@@ -74,7 +74,6 @@ export default function PendantNavbar() {
   const [isWide, setIsWide] = useState(false);
   const [isMeasuring, setIsMeasuring] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [isScrolled, setIsScrolled] = useState(false);
   const [pastHomeHero, setPastHomeHero] = useState(false);
   const isWideRef = useRef(false);
 
@@ -158,7 +157,6 @@ export default function PendantNavbar() {
   useEffect(() => {
     const updateScrollState = () => {
       const y = window.scrollY;
-      setIsScrolled(y > 24);
       setPastHomeHero(y > window.innerHeight * 0.72);
     };
 
@@ -218,11 +216,7 @@ export default function PendantNavbar() {
           <div className="pt-5 sm:pt-7 flex-shrink-0">
             <Link
               href="/"
-              className={`pointer-events-auto inline-flex items-center gap-3.5 group focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#163826] rounded-full transition-all duration-300 ${
-                !isOverDarkHero && isScrolled
-                  ? "bg-[#FAF7F0]/90 backdrop-blur-md border border-[#e6dfd1]/85 shadow-sm px-3.5 py-1.5"
-                  : "pr-2 py-1"
-              }`}
+              className="pointer-events-auto inline-flex items-center gap-3.5 group focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#163826] rounded-full transition-all duration-300 bg-[#FAF7F0]/92 backdrop-blur-md border border-[#e6dfd1]/85 shadow-sm px-3.5 py-1.5"
             >
               <div className="relative w-10 h-10 sm:w-11 sm:h-11 flex-shrink-0 transition-transform duration-500 group-hover:scale-105">
                 <Image
@@ -234,16 +228,10 @@ export default function PendantNavbar() {
                 />
               </div>
               <div className="flex flex-col">
-                <span
-                  className={`font-serif text-lg sm:text-xl font-bold tracking-[0.12em] leading-tight transition-colors ${
-                    isOverDarkHero
-                      ? "text-[#FAF7F0] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]"
-                      : "text-[#163826]"
-                  }`}
-                >
+                <span className="font-serif text-lg sm:text-xl font-bold tracking-[0.12em] leading-tight text-[#163826]">
                   ABD NATURALS
                 </span>
-                <span className="mt-1 h-[1.5px] w-10 bg-gradient-to-r from-[#e4c475] to-transparent rounded-full transition-all duration-300 group-hover:w-16" />
+                <span className="mt-1 h-[1.5px] w-10 bg-gradient-to-r from-[#b8933b] to-transparent rounded-full transition-all duration-300 group-hover:w-16" />
               </div>
             </Link>
           </div>

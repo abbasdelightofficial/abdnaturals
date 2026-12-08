@@ -37,7 +37,7 @@ export default function TermsPage() {
                 2. Natural Hair Care Note
               </h2>
               <p>
-                Our products are made with pure natural oils, butters, and African plant extracts. Even though they are gentle, we always recommend testing a tiny amount on a small spot of skin first. Our hair tips are meant to help your daily routine and do not replace advice from a doctor.
+                Our products are made to be gentle and caring for natural hair. We still recommend testing a tiny amount on a small spot of skin first. Our hair tips are meant to help your daily routine and do not replace advice from a doctor.
               </p>
             </section>
 
